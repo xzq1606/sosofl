@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "require_connectivity": true,
+  "require_time_skew_field": true
+}
+

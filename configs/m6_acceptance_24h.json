@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "window_hours": 30,
+  "min_hours_covered": 24,
+  "max_snapshot_gap_sec": 180,
+  "require_recon_severity": ["OK"],
+  "max_only_reduce_events": 5,
+  "disallow_halt": true
+}

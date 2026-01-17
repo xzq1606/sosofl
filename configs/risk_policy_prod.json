@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "mode": "NORMAL",
+  "rules": {
+    "recon_error_action": "HALT",
+    "recon_warn_action": "ONLY_REDUCE",
+    "position_not_in_plan_action": "ONLY_REDUCE",
+    "position_not_in_plan_allowlist": [],
+    "missing_stop_action": "HALT",
+    "api_fetch_failed_action": "ONLY_REDUCE"
+  },
+  "limits": {
+    "max_positions_count": 10,
+    "max_total_notional": 25000,
+    "max_unrealized_loss_abs": 200,
+    "max_daily_loss_abs": 300
+  }
+}

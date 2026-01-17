@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "max_age_sec": 900,
+  "require_no_order_errors": true,
+  "require_stops": true,
+  "require_achievement": true,
+  "max_achievement_bps": 300.0
+}
+

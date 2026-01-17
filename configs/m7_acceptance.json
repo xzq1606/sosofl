@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "require_limits": true,
+  "min_max_positions_count": 1,
+  "min_max_total_notional": 1,
+  "require_rules": [
+    "recon_error_action",
+    "position_not_in_plan_action",
+    "missing_stop_action",
+    "api_fetch_failed_action"
+  ]
+}
+

@@ -1,0 +1,831 @@
+﻿**********************
+Windows PowerShell 脚本开始
+开始时间: 20260115185145
+用户名: DESKTOP-0Q77I63\Sosofl
+RunAs 用户: DESKTOP-0Q77I63\Sosofl
+配置名称: 
+计算机: DESKTOP-0Q77I63 (Microsoft Windows NT 10.0.19045.0)
+主机应用程序: C:\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe -NoProfile -ExecutionPolicy Bypass -File E:\quant-sosofl\\scripts\\run_fast_gate.ps1 -Profile soak_2h
+进程 ID: 27044
+PSVersion: 5.1.19041.6456
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.19041.6456
+BuildVersion: 10.0.19041.6456
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+FAST_GATE waiting for snapshots... remain_sec=7385 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=7374 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=7364 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=7354 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=7344 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=7334 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=7324 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=7314 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=7304 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=7294 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=7284 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=7274 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=7264 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=7254 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=7244 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=7234 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=7224 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=7214 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=7204 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=7194 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=7184 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=7174 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=7164 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=7154 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=7144 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=7134 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=7124 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=7114 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=7104 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=7094 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=7084 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=7074 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=7064 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=7054 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=7044 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=7034 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=7024 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=7014 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=7004 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6994 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6984 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6974 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6964 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6954 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6944 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6934 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6924 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6914 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6904 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6894 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6884 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6874 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6864 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6854 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6844 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6834 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6824 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6814 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6804 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6794 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6784 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6774 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6764 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6754 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6744 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6734 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6724 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6714 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6704 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6694 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6684 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6674 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6664 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6654 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6644 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6634 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6624 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6614 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6604 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6594 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6584 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6574 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6564 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6554 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6544 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6534 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6524 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6514 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6504 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6494 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6484 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6474 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6464 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6454 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6444 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6434 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6424 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6414 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6404 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6394 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6384 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6374 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6364 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6354 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6344 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6334 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6324 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6314 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6304 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6294 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6284 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6274 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6264 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6254 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6244 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6234 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6224 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6214 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6204 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6194 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6184 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6174 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6164 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6154 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6144 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6134 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6124 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6114 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6104 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6094 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6084 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6074 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6064 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6054 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6044 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6034 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6024 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6014 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=6004 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5994 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5984 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5974 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5964 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5954 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5944 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5934 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5924 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5914 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5904 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5894 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5884 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5874 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5864 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5854 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5844 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5834 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5824 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5814 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5804 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5794 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5784 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5774 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5764 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5754 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5744 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5734 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5724 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5714 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5704 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5694 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5684 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5674 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5664 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5654 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5644 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5634 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5624 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5614 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5604 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5594 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5584 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5574 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5564 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5554 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5544 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5534 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5524 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5514 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5504 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5494 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5484 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5474 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5464 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5454 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5444 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5434 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5424 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5414 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5404 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5394 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5384 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5374 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5364 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5354 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5344 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5334 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5324 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5314 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5304 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5294 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5284 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5274 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5264 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5254 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5244 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5234 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5224 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5214 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5204 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5194 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5184 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5174 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5164 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5154 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5144 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5134 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5124 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5114 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5104 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5094 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5084 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5074 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5064 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5054 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5044 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5034 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5024 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5014 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=5004 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4994 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4984 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4974 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4964 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4954 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4944 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4934 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4924 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4914 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4904 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4894 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4884 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4874 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4864 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4854 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4844 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4834 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4824 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4814 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4804 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4794 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4784 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4774 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4764 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4754 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4744 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4734 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4724 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4714 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4704 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4694 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4684 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4674 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4664 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4654 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4644 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4634 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4624 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4614 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4604 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4594 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4584 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4574 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4564 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4554 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4544 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4534 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4524 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4514 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4504 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4494 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4484 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4474 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4464 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4454 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4444 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4434 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4424 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4414 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4404 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4394 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4384 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4374 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4364 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4354 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4344 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4334 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4324 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4314 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4304 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4294 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4284 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4274 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4264 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4254 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4244 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4234 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4224 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4214 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4204 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4194 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4184 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4174 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4164 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4154 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4144 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4134 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4124 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4114 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4104 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4094 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4084 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4074 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4064 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4054 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4044 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4034 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4024 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4014 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4004 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3994 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3984 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3974 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3964 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3954 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3944 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3934 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3924 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3914 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3904 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3894 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3884 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3874 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3864 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3854 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3844 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3834 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3824 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3814 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3804 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3794 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3784 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3774 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3764 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3754 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3744 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3734 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3724 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3714 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3704 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3694 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3684 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3674 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3664 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3654 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3644 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3634 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3624 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3614 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3604 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3594 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3584 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3574 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3564 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3554 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3544 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3534 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3524 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3514 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3504 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3494 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3484 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3474 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3464 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3454 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3444 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3434 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3424 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3414 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3404 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3394 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3384 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3374 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3364 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3354 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3344 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3334 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3324 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3314 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3304 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3294 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3284 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3274 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3264 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3254 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3244 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3234 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3224 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3214 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3204 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3194 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3184 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3174 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3164 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3154 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3144 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3134 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3124 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3114 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3104 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3094 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3084 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3074 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3064 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3054 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3044 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3034 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3024 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3014 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=3004 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2994 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2984 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2974 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2964 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2954 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2944 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2934 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2924 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2914 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2904 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2894 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2884 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2874 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2864 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2854 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2844 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2834 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2824 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2814 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2804 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2794 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2784 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2774 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2764 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2754 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2744 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2734 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2724 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2714 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2704 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2694 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2684 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2674 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2664 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2654 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2644 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2634 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2624 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2614 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2604 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2594 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2584 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2574 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2564 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2554 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2544 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2534 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2524 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2514 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2504 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2494 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2484 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2474 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2464 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2454 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2444 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2434 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2424 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2414 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2404 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2394 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2384 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2374 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2364 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2354 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2344 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2334 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2324 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2314 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2304 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2294 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2284 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2274 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2264 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2254 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2244 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2234 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2224 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2214 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2204 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2194 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2184 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2174 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2164 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2154 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2144 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2134 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2124 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2114 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2104 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2094 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2084 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2074 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2064 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2054 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2044 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2034 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2024 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2014 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=2004 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1994 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1984 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1974 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1964 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1954 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1944 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1934 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1924 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1914 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1904 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1894 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1884 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1874 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1864 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1854 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1844 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1834 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1824 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1814 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1804 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1794 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1784 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1774 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1764 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1754 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1744 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1734 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1724 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1714 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1704 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1694 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1684 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1674 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1664 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1654 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1644 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1634 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1624 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1614 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1604 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1594 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1584 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1574 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1564 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1554 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1544 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1534 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1524 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1514 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1504 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1494 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1484 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1474 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1464 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1454 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1444 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1434 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1424 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1414 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1404 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1394 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1384 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1374 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1364 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1354 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1344 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1334 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1324 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1314 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1304 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1294 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1284 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1274 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1264 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1254 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1244 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1234 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1224 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1214 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1204 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1194 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1184 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1174 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1164 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1154 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1144 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1134 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1124 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1114 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1104 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1094 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1084 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1074 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1064 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1054 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1044 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1034 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1024 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1014 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=1004 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=994 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=984 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=974 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=964 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=954 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=944 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=934 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=924 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=914 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=904 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=894 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=884 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=874 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=864 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=854 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=844 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=834 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=824 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=814 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=804 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=794 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=784 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=774 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=764 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=754 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=744 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=734 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=724 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=714 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=704 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=694 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=684 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=674 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=664 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=654 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=644 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=634 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=624 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=614 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=604 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=594 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=584 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=574 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=564 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=554 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=544 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=534 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=524 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=514 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=504 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=494 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=484 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=474 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=464 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=454 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=444 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=434 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=424 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=414 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=404 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=394 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=384 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=374 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=364 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=354 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=344 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=334 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=324 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=314 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=304 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=294 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=284 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=274 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=264 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=254 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=244 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=234 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=224 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=214 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=204 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=194 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=184 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=174 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=164 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=154 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=144 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=134 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=124 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=114 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=104 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=94 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=84 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=74 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=64 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=54 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=44 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=34 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=24 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=14 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=4 cfg=configs/m6_acceptance_2h.json
+FAST_GATE waiting for snapshots... remain_sec=0 cfg=configs/m6_acceptance_2h.json
+=== m5_gate: PASS ===
+=== Milestone Check (M0-M5) ===
+PASS  M0.schema_doc  docs/event_schema.md
+PASS  M0.checklist_doc  docs/milestone_checklist.md
+PASS  M0.latest_manifest  reports\runs\20260113_112740_99914b93\manifest.json
+PASS  M1.pnlsnapshot  reports\live_pnl_snapshot.jsonl
+PASS  M1.pnldaily  reports\live_pnl_daily.csv
+PASS  M1.snapshot_field.ts_ms  root
+PASS  M1.snapshot_field.output_dir  root
+PASS  M1.snapshot_field.account  root
+PASS  M1.snapshot_field.income_24h  root
+PASS  M1.snapshot_field.income_since_start  root
+PASS  M1.snapshot_field.today_income  root
+PASS  M2.reconciliation_report  reports\reconciliation_report.jsonl
+PASS  M2.recon_field.ts_ms  root
+PASS  M2.recon_field.mode  root
+PASS  M2.recon_field.output_dir  root
+PASS  M2.recon_field.severity  root
+PASS  M2.recon_field.counts  root
+PASS  M2.recon_field.diffs  root
+PASS  M3.risk_policy  configs\risk_policy.json
+PASS  M3.risk_events  reports\risk_events.jsonl
+PASS  M3.risk_field.ts_ms  root
+PASS  M3.risk_field.mode  root
+PASS  M3.risk_field.output_dir  root
+PASS  M3.risk_field.new_mode  root
+PASS  M3.risk_field.reason  root
+PASS  M4.healthcheck  reports\healthcheck.json
+PASS  M5.acceptance_config  configs\m5_acceptance.json
+PASS  M5.snapshot_fresh  age_ms=3824 cap_ms=180000
+PASS  M5.positions_count_ok  positions_count=0 cap=0
+PASS  M5.income_24h_ok  net_income_24h=0.0 floor=-1e+18
+PASS  M5.recon_severity_ok  severity=OK allowed=['OK']
+PASS  M5.risk_mode_ok  new_mode=NORMAL allowed=['NORMAL']
+PASS  M5.pause_entries_ok  pause_entries=False required=False
+PASS  M5.api_ok  open_orders_error=False positions_error=False
+PASS  M5.pnldaily_parse  last_date=2026-01-15
+PASS  M5.strategy_report  reports\m5_strategy_report.json
+PASS  M5.strategy_whitelist_90d_ok  rows=16 floor=1
+PASS  M5.strategy_overlap_ok  overlap=8 floor=0
+PASS  M5.strategy_topk_overlap_ok  overlap=11 floor=3 k=20
+PASS  M5.strategy_top_median_return_ok  median_return=0.328369769195831 floor=-1.0
+PASS  M5.drill_results  reports\m5_drill_results.json
+PASS  M5.drill_passed  all PASS
+PASS  M5.exec_quality_report  reports\m5_exec_quality_report.json
+PASS  M5.exec_fills_ok  fills=2 floor=0
+PASS  M5.exec_cancel_rate_ok  cancel_rate=0.0 cap=1.0
+=== Decision: GO ===
+latest run_id: 20260113_112740_99914b93
+latest output_dir: reports/runs/20260113_112740_99914b93
+last snapshot ts_ms: 1768481687786
+positions_count: 0
+total_notional: 0.0
+total_unrealized_pnl: 0.0
+last recon severity: OK
+recon open_orders: 0
+recon positions: 0
+recon diffs: 0
+last risk new_mode: NORMAL
+last risk reason: ok
+M5_GATE GO
+=== m6_soak_check: PASS ===
+M6_SOAK PASS
+=== m7_risk_policy_check: PASS ===
+M7_RISK_POLICY PASS
+=== m8_ops_check: PASS ===
+M8_OPS PASS
+PRODUCTION_GATE GO
+FAST_GATE GO
+**********************
+Windows PowerShell 脚本结束
+结束时间: 20260115205454
+**********************

@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+reports/
+data/
+secrets/*.json
+secrets/*.env
+!secrets/*.example.json
+.env
+.env.*

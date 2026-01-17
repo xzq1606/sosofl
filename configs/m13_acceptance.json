@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "required_paths": [
+    "docs/ops_runbook.md",
+    "scripts/emergency_only_reduce.ps1",
+    "scripts/emergency_resume_entries.ps1"
+  ]
+}
+

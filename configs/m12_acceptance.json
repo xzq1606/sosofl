@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "thresholds": {
+    "require_fills": false,
+    "cancel_rate_cap": 1.0,
+    "mean_slippage_bps_cap": 1000000000.0,
+    "p90_slippage_bps_cap": 1000000000.0
+  }
+}
+

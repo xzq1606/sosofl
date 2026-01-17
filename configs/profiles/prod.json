@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "m6_cfg": "configs/m6_acceptance.json",
+  "fast_gate_quick": false,
+  "watch_interval_sec": 60,
+  "require_m10": true,
+  "require_m12": true,
+  "require_m13": true,
+  "m10_cfg": "configs/m10_acceptance.json",
+  "m12_cfg": "configs/m12_acceptance.json",
+  "m13_cfg": "configs/m13_acceptance.json"
+}

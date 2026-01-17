@@ -1,0 +1,32 @@
+﻿**********************
+Windows PowerShell 脚本开始
+开始时间: 20260115010323
+用户名: DESKTOP-0Q77I63\Sosofl
+RunAs 用户: DESKTOP-0Q77I63\Sosofl
+配置名称: 
+计算机: DESKTOP-0Q77I63 (Microsoft Windows NT 10.0.19045.0)
+主机应用程序: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -noexit -command try { . "f:\Trae\resources\app\out\vs\workbench\contrib\terminal\common\scripts\shellIntegration.ps1" } catch {}
+进程 ID: 45748
+PSVersion: 5.1.19041.6456
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.19041.6456
+BuildVersion: 10.0.19041.6456
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+last risk reason: ops_pause
+M5_GATE NO-GO
+=== m6_soak_check: PASS ===
+M6_SOAK PASS
+=== m7_risk_policy_check: PASS ===
+M7_RISK_POLICY PASS
+=== m8_ops_check: PASS ===
+M8_OPS PASS
+PRODUCTION_GATE NO-GO: failed=['m5_gate']
+FAST_GATE NO-GO: production_gate(s) failed
+**********************
+Windows PowerShell 脚本结束
+结束时间: 20260115010526
+**********************

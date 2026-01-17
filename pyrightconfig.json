@@ -1,0 +1,18 @@
+{
+  "include": [
+    "src",
+    "tools",
+    "*.py"
+  ],
+  "exclude": [
+    "**/__pycache__",
+    ".git",
+    ".venv",
+    "reports",
+    ".trae",
+    "dist",
+    "build",
+    "node_modules"
+  ]
+}
+
