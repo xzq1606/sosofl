@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "gate_runs_lookback": 2,
+  "max_top1_weight": 0.7,
+  "max_hhi": 0.5,
+  "require_freeze_false": true,
+  "require_plan_published": false,
+  "require_execute_confirmed": false,
+  "require_pause_entries_false": true
+}
+

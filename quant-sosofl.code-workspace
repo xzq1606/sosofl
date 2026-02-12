@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"name": "quant-sosofl",
+			"path": "."
+		}
+	],
+	"settings": {
+		"python.languageServer": "None",
+		"git.ignoreLimitWarning": true
+	}
+}

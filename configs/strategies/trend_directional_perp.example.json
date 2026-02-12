@@ -1,0 +1,9 @@
+{
+  "symbol": "BTC/USDT",
+  "fast_window": 24,
+  "slow_window": 72,
+  "max_capital": 10000.0,
+  "leverage": 1.0,
+  "min_hold_hours": 24
+}
+

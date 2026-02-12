@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "progress_blockers": {
+    "scale_0_allow_missing_time_skew": true,
+    "require_spaced_go": {
+      "scale": 0,
+      "need": 3,
+      "min_spacing_hours": 4.0
+    }
+  },
+  "time_skew_caps": {
+    "scale_0_max_only_reduce_exceeded": 1,
+    "scale_gt0_max_only_reduce_exceeded": 2
+  },
+  "relative_exec_quality_rules": {
+    "applies_to_scales": [300, 800],
+    "baseline_scale": 100,
+    "p50_ratio_cap": 1.5,
+    "p90_ratio_cap": 2.0,
+    "max_ratio_cap": 3.0,
+    "fill_rate_drop_cap": 0.1,
+    "cancel_rate_ratio_cap": 1.2
+  },
+  "profitability_sample_min": {
+    "applies_to_min_scale": 1000,
+    "min_age_hours": 72.0,
+    "min_fills": 100
+  },
+  "risk_window": {
+    "lookback_minutes": 15,
+    "only_reduce_events_warn": 2,
+    "only_reduce_events_pause": 5,
+    "only_reduce_duration_sec_pause": 600,
+    "halt_any_flatten": true
+  }
+}

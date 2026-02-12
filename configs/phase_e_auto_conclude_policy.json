@@ -1,0 +1,21 @@
+{
+  "lookback_hours": 24.0,
+  "keep_last": 400,
+  "min_consecutive_go": 8,
+  "require_execute_plan_confirm": true,
+  "max_execute_plan_age_sec": 10800,
+  "require_healthcheck_fresh": true,
+  "max_healthcheck_age_sec": 7200,
+  "require_pause_entries_false": true,
+  "require_m16_eligible_if_present": true,
+  "require_error_budget_not_frozen": true,
+  "error_budget_report_path": "error_budget_report.json",
+  "max_error_budget_age_sec": 21600,
+  "require_capital_readiness_allow": true,
+  "capital_readiness_report_path": "capital_readiness_report.json",
+  "max_capital_readiness_age_sec": 86400,
+  "require_pump_fade_gate_go": true,
+  "pump_fade_gate_report_path": "pump_fade_gate_report.json",
+  "min_pump_fade_tier": "GO",
+  "max_pump_fade_gate_age_sec": 21600
+}

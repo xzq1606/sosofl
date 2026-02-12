@@ -1,0 +1,21 @@
+[Unit]
+Description=QuantSoSoFl Phase E Auto Conclude (10m)
+Wants=quant-sosofl-phasee-pipeline-controller.service
+After=quant-sosofl-phasee-pipeline-controller.service
+
+[Service]
+Type=oneshot
+WorkingDirectory=/opt/quant-sosofl
+EnvironmentFile=-/etc/quant-sosofl/env.phase_e
+Environment=PYTHONDONTWRITEBYTECODE=1
+ExecStart=/usr/bin/flock -n /var/lib/quant-sosofl/phase_e_locks/auto_conclude.systemd.lock /opt/quant-sosofl/.venv/bin/python -m tools.phase_e_auto_conclude --output-dir /var/lib/quant-sosofl/phase_e_current --cfg /opt/quant-sosofl/configs/phase_e_auto_conclude_policy.json --write-latest --write-alert
+SuccessExitStatus=2
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectHome=true
+ProtectSystem=strict
+ReadWritePaths=/var/lib/quant-sosofl
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target

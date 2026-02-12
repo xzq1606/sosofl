@@ -1,0 +1,47 @@
+{
+  "version": 2,
+  "mode": "NORMAL",
+  "rules": {
+    "recon_error_action": "HALT",
+    "recon_warn_action": "ONLY_REDUCE",
+    "position_not_in_plan_action": "ONLY_REDUCE",
+    "position_not_in_plan_allowlist": [],
+    "missing_stop_action": "HALT",
+    "api_fetch_failed_action": "ONLY_REDUCE",
+    "connectivity_failed_action": "ONLY_REDUCE",
+    "connectivity_category_actions": {
+      "NETWORK_RESTRICTED": "HALT",
+      "AUTH": "HALT",
+      "TIME_SKEW": "HALT",
+      "NETWORK_TIMEOUT": "ONLY_REDUCE",
+      "NETWORK_DNS": "ONLY_REDUCE",
+      "NETWORK_CONNECTION": "ONLY_REDUCE",
+      "FILTER": "ONLY_REDUCE",
+      "PARAM": "ONLY_REDUCE",
+      "FORCED": "ONLY_REDUCE",
+      "UNKNOWN": "ONLY_REDUCE"
+    },
+    "api_category_actions": {
+      "AUTH": "HALT",
+      "TIME_SKEW": "HALT",
+      "RESTRICTED_LOCATION": "HALT",
+      "RATE_LIMIT": "ONLY_REDUCE",
+      "NETWORK_TIMEOUT": "ONLY_REDUCE",
+      "FORCED": "ONLY_REDUCE",
+      "UNKNOWN": "ONLY_REDUCE"
+    },
+    "order_not_filled_action": "HALT",
+    "time_skew_warn_ms": 500,
+    "time_skew_only_reduce_ms": 900,
+    "time_skew_halt_ms": 1500,
+    "time_skew_action": "HALT",
+    "time_skew_max_ms": 1500
+  },
+  "limits": {
+    "max_positions_count": 8,
+    "max_total_notional": 3000,
+    "max_notional_per_symbol": 500,
+    "max_unrealized_loss_abs": 200,
+    "max_daily_loss_abs": 300
+  }
+}

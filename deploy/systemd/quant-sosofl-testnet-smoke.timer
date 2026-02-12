@@ -1,0 +1,11 @@
+[Unit]
+Description=QuantSoSoFl Testnet Live Smoke Timer
+
+[Timer]
+OnBootSec=5min
+OnUnitActiveSec=6h
+Unit=quant-sosofl-testnet-smoke.service
+
+[Install]
+WantedBy=timers.target
+

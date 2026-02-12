@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "mode": "observe",
+  "inputs": {
+    "execution_plan_latest_json": "execution_plan_latest.json",
+    "execution_plan_latest_csv": "execution_plan_latest.csv"
+  },
+  "limits": {
+    "max_single_symbol_share": 0.35,
+    "min_symbols": 3
+  },
+  "actions": {
+    "warn_action": "HOLD_UPGRADE",
+    "fail_action": "HOLD_UPGRADE"
+  }
+}
+

@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "m6_cfg": "configs/m6_acceptance_smoke.json",
+  "fast_gate_quick": false,
+  "watch_interval_sec": 60,
+  "require_execution_check": true,
+  "require_m5": false,
+  "require_m10": true,
+  "require_m12": true,
+  "require_m13": true,
+  "require_m16": true,
+  "require_m17": true,
+  "m10_cfg": "configs/m10_acceptance.json",
+  "m12_cfg": "configs/m12_acceptance.json",
+  "m13_cfg": "configs/m13_acceptance.json",
+  "m16_cfg": "configs/exec_quality_redline_policy_canary.json",
+  "m17_cfg": "configs/cost_deviation_redline_policy_live.json",
+  "env": {
+    "MAX_TOTAL_NOTIONAL": "300",
+    "RISK_POLICY_PATH": "configs/risk_policies/risk_policy_rollout_300.json",
+    "REQUIRE_ACHIEVEMENT": "0",
+    "REQUIRE_M19": "1",
+    "M19_UNATTENDED_MAX_AGE_SEC": "1800"
+  }
+}

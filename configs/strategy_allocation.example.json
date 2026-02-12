@@ -1,0 +1,14 @@
+{
+  "strategies": {
+    "funding_carry": 0.7,
+    "trend_hedge_gate": 0.3
+  },
+  "risk_budget": {
+    "max_total_notional": 25000,
+    "max_per_symbol_notional": 7500
+  },
+  "max_per_strategy_notional": {
+    "trend_hedge_gate": 7500
+  }
+}
+

@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "require_connectivity": true,
+  "require_time_skew_field": true,
+  "require_time_skew_numeric": true,
+  "max_abs_skew_ms": 900,
+  "require_private_api_probe_ok": true
+}
+

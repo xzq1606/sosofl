@@ -1,0 +1,11 @@
+[Unit]
+Description=QuantSoSoFl Phase E Options Expiry Overlay Calibration Timer
+
+[Timer]
+OnBootSec=7min
+OnUnitActiveSec=6h
+Unit=quant-sosofl-phasee-overlay-calibration.service
+
+[Install]
+WantedBy=timers.target
+

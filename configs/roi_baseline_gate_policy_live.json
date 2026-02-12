@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "window_hours": 24.0,
+  "gate_lookback": 20,
+  "min_consecutive_production_gate_go": 3,
+  "max_halt_count": 0,
+  "max_only_reduce_count": 0,
+  "max_worst_unrealized_drawdown_bps": 300.0,
+  "max_total_cost_bps_p90": 40.0,
+  "max_funding_loss_bps_of_cap": 40.0
+}

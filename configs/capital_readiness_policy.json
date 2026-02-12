@@ -1,0 +1,42 @@
+{
+  "window_hours": 24.0,
+  "gate_runs_lookback": 12,
+  "gate_ok_rate_min": 0.9,
+  "require_soak_pass": true,
+  "ignore_only_reduce_reason_substrings": ["FORCED"],
+  "ignore_only_reduce_reasons_exact": [],
+  "max_real_only_reduce_events": 0,
+  "dependency_only_reduce_reason_substrings": [],
+  "dependency_only_reduce_reasons_exact": [],
+  "internal_only_reduce_events_cap": 0,
+  "stage_overrides": {
+    "TESTNET": {
+      "internal_only_reduce_events_cap": 5,
+      "dependency_only_reduce_reason_substrings": [
+        "CONNECTIVITY_FAILED",
+        "API_FETCH_FAILED:PROBE_TIMEOUT",
+        "OPS_PAUSE:API_FAILED",
+        "OPS_PAUSE:CONNECTIVITY_FAILED"
+      ]
+    }
+  },
+  "max_halt_events": 0,
+  "unrealized_warn_abs": 200.0,
+  "unrealized_stop_abs": 500.0,
+  "min_pnl_days_for_small": 10,
+  "min_sum_net_income_for_small": 0.0,
+  "weekly_min_sum_net_income_for_small": null,
+  "weekly_max_drawdown_abs_for_small": null,
+  "weekly_min_gate_ok_rate_for_small": null,
+  "weekly_max_timeout_order_rate_avg_for_small": null,
+  "weekly_max_order_error_total_for_small": null,
+  "redlines": {
+    "enabled": true,
+    "max_age_sec": 172800,
+    "allow_missing": false,
+    "require_exec_quality_ok": true,
+    "require_cost_deviation_ok": true,
+    "exec_quality_path": "exec_quality_redline_report.json",
+    "cost_deviation_path": "cost_deviation_redline_report.json"
+  }
+}

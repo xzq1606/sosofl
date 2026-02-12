@@ -1,0 +1,35 @@
+{
+  "version": 2,
+  "require_candidates": true,
+  "candidates_csv": "pump_fade_canary.csv",
+  "min_eligible_symbols": 1,
+  "caution_min_eligible_symbols": 3,
+  "caution_funding_pay_rate_abs_gt": 0.00015,
+  "require_stability_matrix": true,
+  "stability_matrix_json": "pump_fade_stability_matrix.json",
+  "stability_requirements": [
+    {
+      "interval": "4h",
+      "universe": "top_volume",
+      "cost_bps_roundtrip": 20,
+      "min_symbols_with_samples": 8,
+      "min_mean_return": 0.0,
+      "min_mean_pnl_to_dd": 0.0,
+      "caution_min_symbols_with_samples": 12
+    },
+    {
+      "interval": "1d",
+      "universe": "top_volume",
+      "cost_bps_roundtrip": 20,
+      "min_symbols_with_samples": 8,
+      "min_mean_return": -0.002,
+      "min_mean_pnl_to_dd": -0.05,
+      "caution_min_symbols_with_samples": 12
+    }
+  ],
+  "decision_weight_mult": {
+    "go": 1.0,
+    "caution": 0.5,
+    "no_go": 0.0
+  }
+}

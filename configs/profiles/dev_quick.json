@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "m6_cfg": "configs/m6_acceptance_dev_quick.json",
+  "fast_gate_quick": true,
+  "watch_interval_sec": 30
+}
+

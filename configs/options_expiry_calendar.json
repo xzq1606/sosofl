@@ -1,0 +1,208 @@
+{
+  "version": 2,
+  "timezone": "UTC",
+  "generated_ts_ms": 1769885346161,
+  "start_utc": "2026-01-31T18:49:06Z",
+  "events": [
+    {
+      "ts_ms": 1769760000000,
+      "label": "monthly_2026-01-30_08:00Z",
+      "products": [
+        "BTC",
+        "ETH"
+      ]
+    },
+    {
+      "ts_ms": 1770364800000,
+      "label": "weekly_2026-02-06_08:00Z",
+      "products": [
+        "BTC",
+        "ETH"
+      ]
+    },
+    {
+      "ts_ms": 1770969600000,
+      "label": "weekly_2026-02-13_08:00Z",
+      "products": [
+        "BTC",
+        "ETH"
+      ]
+    },
+    {
+      "ts_ms": 1771574400000,
+      "label": "weekly_2026-02-20_08:00Z",
+      "products": [
+        "BTC",
+        "ETH"
+      ]
+    },
+    {
+      "ts_ms": 1772179200000,
+      "label": "weekly_2026-02-27_08:00Z",
+      "products": [
+        "BTC",
+        "ETH"
+      ]
+    },
+    {
+      "ts_ms": 1772784000000,
+      "label": "weekly_2026-03-06_08:00Z",
+      "products": [
+        "BTC",
+        "ETH"
+      ]
+    },
+    {
+      "ts_ms": 1773388800000,
+      "label": "weekly_2026-03-13_08:00Z",
+      "products": [
+        "BTC",
+        "ETH"
+      ]
+    },
+    {
+      "ts_ms": 1773993600000,
+      "label": "weekly_2026-03-20_08:00Z",
+      "products": [
+        "BTC",
+        "ETH"
+      ]
+    },
+    {
+      "ts_ms": 1774598400000,
+      "label": "weekly_2026-03-27_08:00Z",
+      "products": [
+        "BTC",
+        "ETH"
+      ]
+    },
+    {
+      "ts_ms": 1775203200000,
+      "label": "weekly_2026-04-03_08:00Z",
+      "products": [
+        "BTC",
+        "ETH"
+      ]
+    },
+    {
+      "ts_ms": 1775808000000,
+      "label": "weekly_2026-04-10_08:00Z",
+      "products": [
+        "BTC",
+        "ETH"
+      ]
+    },
+    {
+      "ts_ms": 1776412800000,
+      "label": "weekly_2026-04-17_08:00Z",
+      "products": [
+        "BTC",
+        "ETH"
+      ]
+    },
+    {
+      "ts_ms": 1777017600000,
+      "label": "weekly_2026-04-24_08:00Z",
+      "products": [
+        "BTC",
+        "ETH"
+      ]
+    },
+    {
+      "ts_ms": 1777622400000,
+      "label": "weekly_2026-05-01_08:00Z",
+      "products": [
+        "BTC",
+        "ETH"
+      ]
+    },
+    {
+      "ts_ms": 1778227200000,
+      "label": "weekly_2026-05-08_08:00Z",
+      "products": [
+        "BTC",
+        "ETH"
+      ]
+    },
+    {
+      "ts_ms": 1778832000000,
+      "label": "weekly_2026-05-15_08:00Z",
+      "products": [
+        "BTC",
+        "ETH"
+      ]
+    },
+    {
+      "ts_ms": 1779436800000,
+      "label": "weekly_2026-05-22_08:00Z",
+      "products": [
+        "BTC",
+        "ETH"
+      ]
+    },
+    {
+      "ts_ms": 1780041600000,
+      "label": "monthly_2026-05-29_08:00Z",
+      "products": [
+        "BTC",
+        "ETH"
+      ]
+    },
+    {
+      "ts_ms": 1782460800000,
+      "label": "monthly_2026-06-26_08:00Z",
+      "products": [
+        "BTC",
+        "ETH"
+      ]
+    },
+    {
+      "ts_ms": 1785484800000,
+      "label": "monthly_2026-07-31_08:00Z",
+      "products": [
+        "BTC",
+        "ETH"
+      ]
+    },
+    {
+      "ts_ms": 1787904000000,
+      "label": "monthly_2026-08-28_08:00Z",
+      "products": [
+        "BTC",
+        "ETH"
+      ]
+    },
+    {
+      "ts_ms": 1790323200000,
+      "label": "monthly_2026-09-25_08:00Z",
+      "products": [
+        "BTC",
+        "ETH"
+      ]
+    },
+    {
+      "ts_ms": 1793347200000,
+      "label": "monthly_2026-10-30_08:00Z",
+      "products": [
+        "BTC",
+        "ETH"
+      ]
+    },
+    {
+      "ts_ms": 1795766400000,
+      "label": "monthly_2026-11-27_08:00Z",
+      "products": [
+        "BTC",
+        "ETH"
+      ]
+    },
+    {
+      "ts_ms": 1798185600000,
+      "label": "monthly_2026-12-25_08:00Z",
+      "products": [
+        "BTC",
+        "ETH"
+      ]
+    }
+  ]
+}

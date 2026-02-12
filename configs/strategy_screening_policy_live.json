@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "data": {
+    "days": 365,
+    "interval": "1h"
+  },
+  "cost": {
+    "turnover_cost_bps": 2.0,
+    "use_cost_deviation_events": true,
+    "cost_deviation_lookback": 14,
+    "use_cost_deviation_report": true,
+    "use_m5_exec_quality_report": true,
+    "use_exec_quality_daily_penalty": true,
+    "exec_quality_lookback": 14,
+    "exec_quality_penalty": {
+      "timeout_order_rate": {"threshold": 0.01, "slope_bps_per_unit": 300.0},
+      "order_error_rate": {"threshold": 0.002, "slope_bps_per_unit": 1200.0},
+      "order_cancel_timeout_rate": {"threshold": 0.002, "slope_bps_per_unit": 800.0},
+      "duplicate_order_rate": {"threshold": 0.005, "slope_bps_per_unit": 300.0},
+      "stop_duplicate_unconfirmed_rate": {"threshold": 0.001, "slope_bps_per_unit": 1500.0}
+    },
+    "slippage_quantile": "mean",
+    "m5_expected_fee_bps": 4.0,
+    "max_turnover_cost_bps": 30.0
+  },
+  "grid": {
+    "fast_windows": [12, 24, 36],
+    "slow_windows": [48, 72, 120],
+    "min_spread_bps_for_entry": [0.0, 2.0]
+  },
+  "constraints": {
+    "min_trades": 5,
+    "max_drawdown_abs": 0.5,
+    "min_symbols_global": 10,
+    "min_ann_log_return": 0.05,
+    "min_sharpe": 0.3,
+    "max_turnover_per_year": 250.0,
+    "max_trades_per_year": 2000,
+    "max_ann_log_return_std": 0.2
+  },
+  "score": {
+    "mode": "project_v2",
+    "weights": {
+      "ann_log_return": 1.0,
+      "sharpe": 0.2,
+      "max_drawdown": 1.0,
+      "turnover_per_year": 0.0,
+      "trades_per_year": 0.0,
+      "ann_log_return_std": 0.6,
+      "coverage": 0.6
+    },
+    "caps": {
+      "ann_log_return_abs": 1.0
+    }
+  },
+  "report": {
+    "topk_params": 5,
+    "topk_per_symbol": 3
+  }
+}

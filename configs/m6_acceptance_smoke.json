@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "window_hours": 0.25,
+  "min_hours_covered": 0.0833,
+  "max_snapshot_gap_sec": 180,
+  "require_recon_severity": ["OK"],
+  "max_only_reduce_events": 20,
+  "ignore_only_reduce_reason_substrings": ["FORCED", "OPS_PAUSE", "API_FAILED", "API_FETCH_FAILED", "CONNECTIVITY_FAILED"],
+  "disallow_halt": true
+}

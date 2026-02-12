@@ -1,0 +1,19 @@
+[Unit]
+Description=QuantSoSoFl Mainnet Daily Status
+
+[Service]
+Type=oneshot
+WorkingDirectory=/opt/quant-sosofl
+EnvironmentFile=-/etc/quant-sosofl/env.mainnet
+Environment=PYTHONDONTWRITEBYTECODE=1
+ExecStart=/usr/bin/flock -n /opt/quant-sosofl/reports_mainnet/daily_status.systemd.lock /opt/quant-sosofl/.venv/bin/python -m tools.daily_status --output-dir /opt/quant-sosofl/reports_mainnet
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectHome=true
+ProtectSystem=strict
+ReadWritePaths=/opt/quant-sosofl/reports_mainnet
+ReadWritePaths=/var/lib/quant-sosofl
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,11 @@
+[Unit]
+Description=QuantSoSoFl Phase E Multi-Symbol Evidence Timer
+
+[Timer]
+OnBootSec=3min
+OnUnitActiveSec=60min
+Unit=quant-sosofl-phasee-multi-symbol-evidence.service
+
+[Install]
+WantedBy=timers.target
+

@@ -1,0 +1,17 @@
+{
+  "mode": "observe",
+  "inputs": {},
+  "limits": {
+    "cost_scale_alpha": 0.5,
+    "max_scale_mult": 10.0,
+    "target_utils": [0.3, 0.5, 0.8, 1.0],
+    "warn_cost_floor_bps": null,
+    "critical_cost_floor_bps": null,
+    "min_size_mult_at_target": 0.5
+  },
+  "actions": {
+    "warn_action": "HOLD_UPGRADE",
+    "fail_action": "DO_NOT_UPGRADE"
+  }
+}
+

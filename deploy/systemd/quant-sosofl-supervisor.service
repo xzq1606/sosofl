@@ -1,0 +1,24 @@
+[Unit]
+Description=QuantSoSoFl Supervisor (24x7)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/quant-sosofl
+EnvironmentFile=/etc/quant-sosofl/env
+Environment=PYTHONDONTWRITEBYTECODE=1
+ExecStart=/usr/bin/flock -n /var/lib/quant-sosofl/supervisor.systemd.lock /opt/quant-sosofl/scripts/run_supervisor_linux.sh
+Restart=always
+RestartSec=5
+KillSignal=SIGINT
+TimeoutStopSec=30
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectHome=true
+ProtectSystem=strict
+ReadWritePaths=/var/lib/quant-sosofl
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target

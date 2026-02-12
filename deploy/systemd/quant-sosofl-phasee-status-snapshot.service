@@ -1,0 +1,18 @@
+[Unit]
+Description=QuantSoSoFl Phase E Status Snapshot (15m)
+
+[Service]
+Type=oneshot
+WorkingDirectory=/opt/quant-sosofl
+EnvironmentFile=-/etc/quant-sosofl/env.phase_e
+Environment=PYTHONDONTWRITEBYTECODE=1
+ExecStart=/usr/bin/flock -n /var/lib/quant-sosofl/phase_e_locks/status_snapshot.systemd.lock /opt/quant-sosofl/.venv/bin/python -m tools.phase_e_status_snapshot --output-dir /var/lib/quant-sosofl/phase_e_current --window-minutes 60 --write-file --keep-snapshots-max 4000 --keep-snapshots-days 30
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectHome=true
+ProtectSystem=strict
+ReadWritePaths=/var/lib/quant-sosofl
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target

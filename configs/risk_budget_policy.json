@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "mode": "observe",
+  "inputs": {
+    "snapshot_prefer": "live_pnl_snapshot.jsonl",
+    "snapshot_fallback": "pnl_snapshots.jsonl",
+    "risk_events": "risk_events.jsonl",
+    "concentration_budget_report": "concentration_budget_report.json"
+  },
+  "limits": {
+    "max_total_notional_utilization": 0.95,
+    "max_funding_cost_bps_24h": 5.0,
+    "min_liquidation_distance_bps_warn": 200.0,
+    "min_liquidation_distance_bps_critical": 100.0
+  },
+  "actions": {
+    "warn_action": "HOLD_UPGRADE",
+    "fail_action": "HOLD_UPGRADE"
+  }
+}

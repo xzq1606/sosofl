@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "symbols": ["BTC/USDT", "ETH/USDT"],
+  "days": 90,
+  "interval": "1h",
+  "offline": true,
+  "data_cache_dir": "",
+  "execution_mode": "dynamic",
+  "cost_model": {
+    "fee_bps_add": 0.0,
+    "slippage_bps_add": 0.0,
+    "maker_slippage_bps": 0.5,
+    "taker_slippage_bps": 2.0,
+    "maker_fill_ratio": 0.6,
+    "base_maker_fill_ratio": 0.8,
+    "rebalance_deadband_bps": 30.0,
+    "min_notional_diff": 5.0
+  },
+  "strategy": {
+    "fast_window": 24,
+    "slow_window": 72,
+    "atr_window": 48,
+    "atr_stop_mult": 3.0,
+    "adx_window": 14,
+    "min_adx": 0.0,
+    "min_hold_hours": 8,
+    "max_funding_pay_rate": 0.00005,
+    "trade_only_on_funding_time": false,
+    "hysteresis_bps": 0.0
+  },
+  "portfolio": {
+    "max_capital": 10000.0,
+    "leverage": 1.0
+  }
+}

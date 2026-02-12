@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "kpi_thresholds": {
+    "min_consecutive_gate_ok_days": 5,
+    "max_m5_error_rate": 0.01,
+    "max_m5_slippage_bps": 10,
+    "max_only_reduce_per_day": 2,
+    "halt_count_must_be_zero": true
+  }
+}

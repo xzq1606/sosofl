@@ -1,0 +1,15 @@
+{
+  "name": "trendshort_90d_acceptance",
+  "window_days": 90,
+  "interval": "1h",
+  "execution_mode": "dynamic",
+  "baseline": {
+    "min_return_pct": 0.0,
+    "max_drawdown_abs": 0.05
+  },
+  "stress": {
+    "fee_bps_add": 1.0,
+    "slippage_bps_add": 1.0,
+    "min_return_pct": -0.01
+  }
+}

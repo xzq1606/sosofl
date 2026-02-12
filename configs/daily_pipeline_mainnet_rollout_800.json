@@ -1,0 +1,75 @@
+{
+  "rank": {
+    "topn": 8,
+    "days": 90,
+    "days_list": [90, 30],
+    "stability_filters": {
+      "min_trade_count_30d": 10,
+      "max_dd_abs_30d": 0.4,
+      "min_return_30d": 0.0,
+      "min_pnl_to_dd_30d": 0.0,
+      "min_cost_adj_return_30d": 0.0
+    },
+    "days_overrides": {
+      "30": {
+        "min_trades": 20,
+        "max_dd_abs": 0.45,
+        "min_return": 0.0,
+        "min_pnl_to_dd": 0.0
+      }
+    },
+    "execution_mode": "dynamic",
+    "min_trades": 60,
+    "max_dd_abs": 0.35,
+    "min_return": 0.03,
+    "min_pnl_to_dd": 0.2
+  },
+  "plan": {
+    "days": 7,
+    "base_capital": 800,
+    "min_capital": 100,
+    "max_capital": 1000
+  },
+  "portfolio": {
+    "strategy_allocation_path": "configs/strategy_allocations/mainnet_rollout_800.json"
+  },
+  "instructions": {
+    "lookback_days": 7,
+    "atr_window": 48,
+    "atr_stop_mult": 3.0,
+    "leverage": 1.0,
+    "max_positions": 1,
+    "total_capital_budget": 800,
+    "allocation_mode": "atr_equal_risk",
+    "maker_prob_threshold": 0.6,
+    "entry_offset_bps": 1.0,
+    "fallback_offset_bps": 2.0,
+    "post_only_timeout_hours": 2
+  },
+  "execution": {
+    "max_requotes": 2,
+    "requote_step_bps": 0.5,
+    "max_slippage_bps": 4.0,
+    "fallback_mode": "LIMIT_THEN_MARKET"
+  },
+  "cost": {
+    "expected_taker_fee_bps": 4.0,
+    "expected_adverse_slippage_bps_mean": 2.0
+  },
+  "executor": {
+    "mode": "live",
+    "testnet": false,
+    "confirm_live": "YES",
+    "use_user_data_ws": true,
+    "max_actions_per_run": 6,
+    "action_cooldown_seconds": 3,
+    "allow_external_orders": false,
+    "max_total_notional": 800,
+    "require_stop_for_position": true,
+    "auto_attach_stop": true,
+    "cancel_on_plan_change": true,
+    "dry_run_advance": false,
+    "loop_seconds": 15,
+    "target_fill_ratio": 0.98
+  }
+}

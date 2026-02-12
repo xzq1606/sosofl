@@ -1,0 +1,11 @@
+[Unit]
+Description=QuantSoSoFl Mainnet Soak Hourly Snapshot Timer
+
+[Timer]
+OnCalendar=hourly
+Persistent=true
+AccuracySec=1min
+Unit=quant-sosofl-mainnet-soak-hourly-snapshot.service
+
+[Install]
+WantedBy=timers.target

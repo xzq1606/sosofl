@@ -1,0 +1,12 @@
+{
+  "name": "trendshort_rollout_100_acceptance",
+  "mode": "aggregate",
+  "baseline": {
+    "min_return_pct": -0.02,
+    "max_drawdown_abs": 0.05
+  },
+  "stress": {
+    "min_return_pct": -0.03,
+    "max_drawdown_abs": 0.05
+  }
+}

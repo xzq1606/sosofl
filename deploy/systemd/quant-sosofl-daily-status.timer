@@ -1,0 +1,11 @@
+[Unit]
+Description=QuantSoSoFl Daily Status Timer
+
+[Timer]
+OnCalendar=*-*-* 09:05:00
+Persistent=true
+Unit=quant-sosofl-daily-status.service
+
+[Install]
+WantedBy=timers.target
+

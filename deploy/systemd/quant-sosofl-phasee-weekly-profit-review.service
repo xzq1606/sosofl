@@ -1,0 +1,18 @@
+[Unit]
+Description=QuantSoSoFl Phase E Weekly Profit Review
+
+[Service]
+Type=oneshot
+WorkingDirectory=/opt/quant-sosofl
+EnvironmentFile=-/etc/quant-sosofl/env.phase_e
+Environment=PYTHONDONTWRITEBYTECODE=1
+ExecStart=/usr/bin/flock -n /var/lib/quant-sosofl/phase_e_locks/weekly_profit_review.systemd.lock /opt/quant-sosofl/.venv/bin/python -m tools.weekly_profit_review --output-dir /var/lib/quant-sosofl/phase_e_current
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectHome=true
+ProtectSystem=strict
+ReadWritePaths=/var/lib/quant-sosofl
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target

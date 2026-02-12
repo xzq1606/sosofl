@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "mode": "observe",
+  "inputs": {
+    "files": ["executor_events.jsonl", "risk_events.jsonl", "alerts.jsonl", "live_pnl_snapshot.jsonl"],
+    "warn_mb": 300,
+    "fail_mb": 800
+  },
+  "actions": {
+    "warn_action": "HOLD_UPGRADE"
+  }
+}
+

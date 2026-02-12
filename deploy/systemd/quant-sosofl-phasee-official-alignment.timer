@@ -1,0 +1,11 @@
+[Unit]
+Description=QuantSoSoFl Phase E Binance Official Alignment Monitor Timer
+
+[Timer]
+OnBootSec=3min
+OnUnitActiveSec=6h
+Unit=quant-sosofl-phasee-official-alignment.service
+
+[Install]
+WantedBy=timers.target
+

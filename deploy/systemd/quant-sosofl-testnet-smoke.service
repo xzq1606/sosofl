@@ -1,0 +1,21 @@
+[Unit]
+Description=QuantSoSoFl Testnet Live Smoke (Periodic)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=/opt/quant-sosofl
+EnvironmentFile=-/etc/quant-sosofl/env
+EnvironmentFile=-/etc/quant-sosofl/testnet_smoke.env
+Environment=PYTHONDONTWRITEBYTECODE=1
+ExecStart=/usr/bin/flock -n /var/lib/quant-sosofl/testnet_smoke.systemd.lock /opt/quant-sosofl/scripts/run_testnet_smoke_linux.sh
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectHome=true
+ProtectSystem=strict
+ReadWritePaths=/opt/quant-sosofl/reports
+UMask=0077
+ReadWritePaths=/var/lib/quant-sosofl
+UMask=0077
+

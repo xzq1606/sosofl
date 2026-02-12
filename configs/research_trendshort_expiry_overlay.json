@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "base_cfg": "configs/research_trendshort_minimal.json",
+  "calendar_path": "configs/options_expiry_calendar.json",
+  "expiry_window_hours": 48.0,
+  "overlay": {
+    "reduce_risk_on_window": true,
+    "max_notional_multiplier_on_window": 0.6,
+    "leverage_multiplier_on_window": 0.8,
+    "stop_tighten_multiplier_on_window": 1.2,
+    "enable_gating": true,
+    "gating_logic": "any",
+    "min_abs_return_1h_for_action": 0.01
+  }
+}

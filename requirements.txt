@@ -1,0 +1,4 @@
+pandas==2.3.3
+binance-futures-connector==4.1.0
+binance-connector==3.11.0
+

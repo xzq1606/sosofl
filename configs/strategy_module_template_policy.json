@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "module": "example",
+  "candidates": {
+    "json": "example_candidates.json",
+    "csv": "example_candidates.csv",
+    "topn": 10
+  },
+  "gate": {
+    "json": "example_gate_report.json",
+    "ok_weight_mult": 1.0,
+    "no_go_weight_mult": 0.0,
+    "min_eligible": 1
+  }
+}
+

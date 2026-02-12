@@ -1,0 +1,30 @@
+{
+  "window": {
+    "mode": "rolling",
+    "window_hours": 48
+  },
+  "require_executor_span_minutes": 2880,
+  "executor_span_slack_minutes": 2,
+  "m17": {
+    "enabled": true,
+    "cfg_path": "/opt/quant-sosofl/configs/m17_a_to_b_acceptance_rolling48.json",
+    "use_existing_report_only": false
+  },
+  "alerts": {
+    "critical_alerts_cap": 0
+  },
+  "risk_events": {
+    "halt_cap": 0
+  },
+  "m9_execution": {
+    "enabled": true,
+    "max_age_sec": 600,
+    "require_apply": true,
+    "require_no_order_errors": true,
+    "require_stops": false
+  },
+  "m14_profitability": {
+    "enabled": false,
+    "cfg_path": "configs/m14_acceptance.json"
+  }
+}

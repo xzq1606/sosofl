@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "max_positions": 10,
+  "min_positions": 3,
+  "max_cost_bps_roundtrip": 15.0,
+  "max_abs_funding_pay_rate": 0.00025,
+  "min_edge_score": null,
+  "blacklist_ttl": {
+    "enabled": true,
+    "state_file": "universe_governance_blacklist.json",
+    "ttl_sec_default": 21600,
+    "ttl_sec_by_reason": {
+      "pump_fade_no_go_reason": 43200,
+      "not_eligible": 28800,
+      "funding_pay_rate_abs_too_high": 21600,
+      "cost_bps_roundtrip_too_high": 21600
+    },
+    "reasons_to_blacklist": [
+      "pump_fade_no_go_reason",
+      "not_eligible",
+      "funding_pay_rate_abs_too_high",
+      "cost_bps_roundtrip_too_high"
+    ],
+    "release_good_streak": 2,
+    "max_entries": 500
+  }
+}

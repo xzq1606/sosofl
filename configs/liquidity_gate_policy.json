@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "mode": "observe",
+  "inputs": {
+    "m5_exec_quality_report": "m5_exec_quality_report.json",
+    "cost_deviation_report": "cost_deviation_report.json",
+    "cost_deviation_events": "cost_deviation_events.jsonl",
+    "cd_events_lookback": 28
+  },
+  "constraints": {
+    "slippage_p90_bps_cap": 20.0,
+    "fee_bps_cap": 8.0
+  },
+  "actions": {
+    "warn_action": "HOLD_UPGRADE",
+    "fail_action": "REDUCE_POSITION_SIZE"
+  }
+}
+

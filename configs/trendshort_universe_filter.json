@@ -1,0 +1,8 @@
+{
+  "name": "trendshort_universe_filter",
+  "notes": "Optional filter to exclude symbols that are structurally bad for TrendShort (high churn / high cost sensitivity).",
+  "filters": {
+    "max_trade_count_90d": 160,
+    "max_avg_slippage_bps": 2.5
+  }
+}

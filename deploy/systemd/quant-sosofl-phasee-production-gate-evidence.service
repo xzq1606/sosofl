@@ -1,0 +1,19 @@
+[Unit]
+Description=QuantSoSoFl Phase E Production Gate Evidence
+
+[Service]
+Type=oneshot
+WorkingDirectory=/opt/quant-sosofl
+EnvironmentFile=-/etc/quant-sosofl/env.phase_e
+Environment=PYTHONDONTWRITEBYTECODE=1
+ExecStart=/usr/bin/flock -n /var/lib/quant-sosofl/phase_e_locks/production_gate_evidence.systemd.lock /bin/bash -lc '/opt/quant-sosofl/.venv/bin/python -m tools.phase_e_production_gate_evidence --output-dir /var/lib/quant-sosofl/phase_e_current --lookback-hours "${PHASEE_GATE_EVIDENCE_LOOKBACK_HOURS:-24}" --keep-last "${PHASEE_GATE_EVIDENCE_KEEP_LAST:-400}" --min-consecutive-go "${PHASEE_GATE_EVIDENCE_MIN_CONSEC_GO:-0}" --write-alert'
+SuccessExitStatus=2
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectHome=true
+ProtectSystem=strict
+ReadWritePaths=/var/lib/quant-sosofl
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target

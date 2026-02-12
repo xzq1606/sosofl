@@ -1,0 +1,10 @@
+[Unit]
+Description=QuantSoSoFl Phase E Capital Readiness Timer
+
+[Timer]
+OnBootSec=3min
+OnUnitActiveSec=15min
+Unit=quant-sosofl-phasee-capital-readiness.service
+
+[Install]
+WantedBy=timers.target

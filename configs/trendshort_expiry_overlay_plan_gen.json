@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "calendar_path": "configs/options_expiry_calendar.json",
+  "expiry_window_hours": 48.0,
+  "data": {
+    "days": 90,
+    "interval": "1h"
+  },
+  "trend_short": {
+    "fast_window": 24,
+    "slow_window": 72,
+    "min_spread_bps_for_entry": 0.0
+  },
+  "overlay": {
+    "reduce_risk_on_window": true,
+    "max_notional_multiplier_on_window": 0.6,
+    "leverage_multiplier_on_window": 0.8,
+    "stop_tighten_multiplier_on_window": 1.2,
+    "enable_gating": true,
+    "gating_logic": "any",
+    "min_abs_return_1h_for_action": 0.01,
+    "min_range_1h_for_action": 0.0,
+    "min_abs_funding_z_for_action": 0.0,
+    "enhance_risk_on_window": false,
+    "max_notional_multiplier_on_window_enhance": 1.2,
+    "leverage_multiplier_on_window_enhance": 1.1
+  },
+  "plan": {
+    "max_positions": 10,
+    "total_capital_budget": 10000.0,
+    "leverage": 1.0,
+    "maker_prob_threshold": 0.6,
+    "entry_offset_bps": 1.0,
+    "fallback_offset_bps": 2.0,
+    "atr_stop_mult": 3.0,
+    "executor_mode": "dry_run"
+  },
+  "net_alpha": {
+    "enabled": true,
+    "cost_weight": 0.3,
+    "use_cost_deviation_events": true,
+    "cost_deviation_lookback": 14,
+    "use_cost_deviation_report": true,
+    "slippage_quantile": "p90",
+    "fallback_cost_bps": 6.0,
+    "use_exec_quality_daily_penalty": true,
+    "exec_quality_lookback": 14,
+    "exec_quality_penalty": {
+      "timeout_order_rate": {"threshold": 0.01, "slope_bps_per_unit": 300.0},
+      "order_error_rate": {"threshold": 0.002, "slope_bps_per_unit": 1200.0}
+    }
+  },
+  "funding_z_window": 48,
+  "funding_carry": {
+    "enabled": true,
+    "window": 24,
+    "score_weight_bps": 1.0,
+    "max_funding_pay_rate": 0.0005,
+    "min_funding_recv_rate": -1.0
+  },
+  "vol_target": {
+    "enabled": true,
+    "window": 72,
+    "target_vol_1h": 0.002,
+    "min_mult": 0.4,
+    "max_mult": 1.2
+  }
+}

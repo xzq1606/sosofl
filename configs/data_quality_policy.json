@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "mode": "observe",
+  "inputs": {
+    "strategy_screening_report": "strategy_screening_report.json",
+    "max_age_sec": 129600
+  },
+  "constraints": {
+    "expected_days": 365,
+    "expected_interval": "1h",
+    "min_symbols": 20,
+    "min_expected_bars_frac": 0.85,
+    "max_low_bars_frac": 0.4
+  },
+  "actions": {
+    "warn_action": "HOLD_UPGRADE",
+    "fail_action": "ENFORCE_ONLY_REDUCE"
+  }
+}
+

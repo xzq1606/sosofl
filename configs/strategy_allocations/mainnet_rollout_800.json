@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "strategies": {
+    "trend_short": 1.0
+  },
+  "risk_budget": {
+    "max_total_notional": 800.0,
+    "max_per_symbol_notional": 800.0,
+    "max_per_cluster_notional": null,
+    "max_per_cluster_notional_map": {}
+  },
+  "max_per_strategy_notional": {},
+  "clusters": {}
+}

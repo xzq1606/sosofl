@@ -1,0 +1,12 @@
+/var/lib/quant-sosofl/*.jsonl /var/lib/quant-sosofl/*.csv /var/lib/quant-sosofl/*.json /opt/quant-sosofl/reports/*.jsonl /opt/quant-sosofl/reports/*.csv /opt/quant-sosofl/reports/*.json {
+  daily
+  rotate 14
+  compress
+  delaycompress
+  missingok
+  notifempty
+  dateext
+  dateformat -%Y%m%d
+  maxsize 200M
+  su root root
+}

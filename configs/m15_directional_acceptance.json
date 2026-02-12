@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "beta_scan_dir": "",
+  "beta_scan_history_n": 3,
+  "symbols": ["BTC/USDT", "ETH/USDT"],
+  "min_beta_capture": 0.8,
+  "fail_beta_capture": 0.7,
+  "consecutive_failures": 3,
+  "max_trade_count_cap": 100,
+  "max_drawdown_abs": 0.3,
+  "_comment_only_reduce_ratio_cap": "Phase E (dry-run/runner) 才启用；Phase A-D 建议保持 null，避免离线产物或历史 risk_events 污染导致误判",
+  "only_reduce_ratio_cap": null,
+  "only_reduce_lookback_hours": 24.0
+}

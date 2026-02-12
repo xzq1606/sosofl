@@ -1,0 +1,10 @@
+[Unit]
+Description=QuantSoSoFl Phase E Auto Rollback Timer
+
+[Timer]
+OnBootSec=2min
+OnUnitActiveSec=60s
+Unit=quant-sosofl-phasee-auto-rollback.service
+
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,11 @@
+[Unit]
+Description=QuantSoSoFl Phase E Auto Remediate Timer
+
+[Timer]
+OnBootSec=2min
+OnUnitActiveSec=10min
+Unit=quant-sosofl-phasee-auto-remediate.service
+
+[Install]
+WantedBy=timers.target
+

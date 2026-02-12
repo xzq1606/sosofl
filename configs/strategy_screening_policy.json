@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "data": {
+    "days": 365,
+    "interval": "1h"
+  },
+  "cost": {
+    "turnover_cost_bps": 2.0
+  },
+  "grid": {
+    "fast_windows": [12, 24, 36],
+    "slow_windows": [48, 72, 120],
+    "min_spread_bps_for_entry": [0.0, 2.0]
+  },
+  "constraints": {
+    "min_trades": 5,
+    "max_drawdown_abs": 0.5,
+    "min_symbols_global": 8,
+    "min_ann_log_return": 0.03,
+    "min_sharpe": 0.2,
+    "max_turnover_per_year": 350.0,
+    "max_trades_per_year": 3000,
+    "max_ann_log_return_std": 0.25
+  },
+  "score": {
+    "mode": "project_v1",
+    "weights": {
+      "ann_log_return": 1.0,
+      "sharpe": 0.2,
+      "max_drawdown": 1.0,
+      "turnover_per_year": 0.02,
+      "trades_per_year": 0.01,
+      "ann_log_return_std": 0.5,
+      "coverage": 0.5
+    },
+    "caps": {
+      "ann_log_return_abs": 1.0
+    }
+  },
+  "report": {
+    "topk_params": 5,
+    "topk_per_symbol": 3
+  },
+  "trials_export": {
+    "enabled": true,
+    "max_global_trials": 5,
+    "max_symbols": 30,
+    "min_bars": 800,
+    "store_returns": true,
+    "returns_tail_bars": 3000,
+    "dir": "strategy_trials"
+  }
+}

@@ -1,0 +1,18 @@
+[Unit]
+Description=QuantSoSoFl Phase E Profitability Soft Gate (3d checkpoint)
+
+[Service]
+Type=oneshot
+WorkingDirectory=/opt/quant-sosofl
+EnvironmentFile=-/etc/quant-sosofl/env.phase_e
+Environment=PYTHONDONTWRITEBYTECODE=1
+ExecStart=/usr/bin/flock -n /var/lib/quant-sosofl/phase_e_locks/profitability_soft_gate.systemd.lock /opt/quant-sosofl/.venv/bin/python -m tools.phase_e_profitability_soft_gate --output-dir /var/lib/quant-sosofl/phase_e_current --days 3 --min-sum-net-income 0.01 --require-no-halt --alert-on-fail
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectHome=true
+ProtectSystem=strict
+ReadWritePaths=/var/lib/quant-sosofl
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target

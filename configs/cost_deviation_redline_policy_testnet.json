@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "lookback_days": 7,
+  "min_days": 1,
+  "limits": {
+    "total_cost_bps_p90_max": 20.0
+  }
+}

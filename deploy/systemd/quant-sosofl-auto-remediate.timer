@@ -1,0 +1,11 @@
+[Unit]
+Description=QuantSoSoFl Auto Remediate Timer
+
+[Timer]
+OnBootSec=2min
+OnUnitActiveSec=30min
+Unit=quant-sosofl-auto-remediate.service
+
+[Install]
+WantedBy=timers.target
+

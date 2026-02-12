@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "whitelist_csv": "configs/whitelists/universe_active.csv",
+  "challenger_screening_cfg": "configs/strategy_screening_policy_live.json",
+  "base_alpha_cfg": "configs/directional_short_perp_plan_gen.json",
+  "plan_publish_alpha_cfg": "configs/directional_short_perp_plan_gen.json",
+  "max_positions": 10
+}
+

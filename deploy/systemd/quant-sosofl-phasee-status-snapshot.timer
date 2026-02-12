@@ -1,0 +1,10 @@
+[Unit]
+Description=QuantSoSoFl Phase E Status Snapshot Timer
+
+[Timer]
+OnBootSec=2min
+OnUnitActiveSec=15min
+Unit=quant-sosofl-phasee-status-snapshot.service
+
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,11 @@
+[Unit]
+Description=QuantSoSoFl Phase E Cost Deviation Report Timer
+
+[Timer]
+OnCalendar=*-*-* 00:25:00
+Persistent=true
+RandomizedDelaySec=300
+
+[Install]
+WantedBy=timers.target
+

@@ -1,0 +1,8 @@
+{
+  "version": 3,
+  "require_connectivity": true,
+  "require_time_skew_field": false,
+  "require_time_skew_numeric": false,
+  "max_abs_skew_ms": 900
+}
+

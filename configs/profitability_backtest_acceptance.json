@@ -1,0 +1,21 @@
+{
+  "days": 90,
+  "prefixes": [
+    "base_90d_",
+    "stress_90d_"
+  ],
+  "baseline": {
+    "p50_min_pct": 0.0,
+    "p10_min_pct": -2.0,
+    "require_segmented": true
+  },
+  "stress": {
+    "p50_min_pct": 0.0,
+    "p10_min_pct": -2.0,
+    "require_segmented": true
+  },
+  "segmented": {
+    "p50_min_pct": 0.0
+  }
+}
+

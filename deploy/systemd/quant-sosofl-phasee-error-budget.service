@@ -1,0 +1,19 @@
+[Unit]
+Description=QuantSoSoFl Phase E Error Budget Report (15m)
+
+[Service]
+Type=oneshot
+WorkingDirectory=/opt/quant-sosofl
+EnvironmentFile=-/etc/quant-sosofl/env.phase_e
+Environment=PYTHONDONTWRITEBYTECODE=1
+ExecStart=/usr/bin/flock -n /var/lib/quant-sosofl/phase_e_locks/error_budget.systemd.lock /opt/quant-sosofl/.venv/bin/python -m tools.error_budget_report --output-dir /var/lib/quant-sosofl/phase_e_current --cfg configs/phase_e_error_budget_policy.json
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectHome=true
+ProtectSystem=strict
+ReadWritePaths=/var/lib/quant-sosofl
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target
+

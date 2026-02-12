@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "m6_cfg": "configs/m6_acceptance_smoke.json",
+  "fast_gate_quick": false,
+  "watch_interval_sec": 60,
+  "require_m5": true,
+  "require_m10": true,
+  "require_m12": true,
+  "require_m13": true,
+  "require_m22": true,
+  "m10_cfg": "configs/m10_acceptance_phase_e.json",
+  "m12_cfg": "configs/m12_acceptance.json",
+  "m13_cfg": "configs/m13_acceptance.json",
+  "env": {
+    "BINANCE_TESTNET": "1",
+    "BINANCE_SECRETS_FILE": "/etc/quant-sosofl/binance.json",
+    "EXECUTOR_MODE": "LIVE",
+    "APPLY_EXECUTION_PLAN": "1",
+    "CONFIRM_EXECUTE_PLAN": "1",
+    "OUTPUT_DIR": "/var/lib/quant-sosofl/phase_e_current",
+    "ACCEPTANCE_PROFILE": "rollout_300_canary",
+    "PHASEE_PRODUCTION_GATE_PROFILE": "rollout_300_canary",
+    "PHASEE_GATE_EVIDENCE_MIN_CONSEC_GO": "24",
+    "REQUIRE_M19": "1",
+    "M19_UNATTENDED_MAX_AGE_SEC": "1800",
+    "RISK_POLICY_PATH": "configs/risk_policies/risk_policy_rollout_300.json",
+    "MAX_TOTAL_NOTIONAL": "300",
+    "SHORT_ONLY_ENFORCE": "1"
+  }
+}

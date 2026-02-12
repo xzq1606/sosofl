@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "base_cfg": "configs/research_trendshort_minimal.json",
+  "variants": {
+    "A": {
+      "strategy": {
+        "fast_window": 24,
+        "slow_window": 72
+      }
+    },
+    "B": {
+      "strategy": {
+        "fast_window": 12,
+        "slow_window": 96
+      }
+    }
+  }
+}

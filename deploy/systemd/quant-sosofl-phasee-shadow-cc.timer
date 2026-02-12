@@ -1,0 +1,12 @@
+[Unit]
+Description=QuantSoSoFl Phase E Shadow C/C Compare Timer
+
+[Timer]
+OnBootSec=5min
+OnUnitActiveSec=30min
+AccuracySec=1min
+Unit=quant-sosofl-phasee-shadow-cc.service
+
+[Install]
+WantedBy=timers.target
+

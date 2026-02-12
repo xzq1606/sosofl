@@ -1,0 +1,21 @@
+[Unit]
+Description=QuantSoSoFl Phase E Daily Gate
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=/opt/quant-sosofl
+EnvironmentFile=-/etc/quant-sosofl/env.phase_e
+Environment=PYTHONDONTWRITEBYTECODE=1
+ExecStartPre=/usr/bin/flock -n /var/lib/quant-sosofl/phase_e_locks/daily_gate.systemd.lock /opt/quant-sosofl/.venv/bin/python -m tools.directional_phase_e_precheck --run-dir /var/lib/quant-sosofl/phase_e_current --healthcheck-max-age-sec 300 --min-pnl-snapshots 3 --min-pnl-coverage-sec 300 --max-pnl-gap-sec 180
+ExecStart=/usr/bin/flock -n /var/lib/quant-sosofl/phase_e_locks/daily_gate.systemd.lock /opt/quant-sosofl/.venv/bin/python -m tools.directional_daily_gate --run-dir /var/lib/quant-sosofl/phase_e_current --profile directional_short_scale50_phase_e --min-beta 0.0
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectHome=true
+ProtectSystem=strict
+ReadWritePaths=/var/lib/quant-sosofl
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target

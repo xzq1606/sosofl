@@ -1,0 +1,11 @@
+[Unit]
+Description=QuantSoSoFl Phase E Plan Publish Timer
+
+[Timer]
+OnBootSec=3min
+OnUnitActiveSec=1h
+Unit=quant-sosofl-phasee-plan-publish.service
+
+[Install]
+WantedBy=timers.target
+

@@ -1,0 +1,16 @@
+{
+  "mode": "observe",
+  "inputs": {
+    "execution_plan_latest_json": "execution_plan_latest.json",
+    "execution_plan_latest_csv": "execution_plan_latest.csv"
+  },
+  "limits": {
+    "min_symbols": 3,
+    "max_single_symbol_share": 0.35,
+    "estimated_algo_orders_per_symbol": 1
+  },
+  "actions": {
+    "warn_action": "HOLD_UPGRADE",
+    "fail_action": "HOLD_UPGRADE"
+  }
+}

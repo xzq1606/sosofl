@@ -1,0 +1,8 @@
+{
+  "schema": "oneclick_resume_policy_v1",
+  "window_sec": 600,
+  "probe_max_age_sec": 120,
+  "require_gate": true,
+  "gate_max_age_sec": 3600
+}
+

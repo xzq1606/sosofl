@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "window_days": 7,
+  "min_days_covered": 5,
+  "min_sum_net_income": 0.0,
+  "max_drawdown_abs": 999999999.0,
+  "min_attribution_abs_income_symbol_ratio": 0.6,
+  "max_fee_bps_deviation": 2.0,
+  "max_slippage_bps_mean_deviation": 1.5,
+  "min_net_minus_error_band_usdt": 0.0,
+  "min_net_over_error_band_multiple": 1.5,
+  "require_cost_report_latest_date_match": true
+}

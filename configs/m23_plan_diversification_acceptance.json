@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "min_symbols": 2,
+  "max_weight": 0.7,
+  "max_hhi": 0.7,
+  "allow_single_symbol": false
+}
+

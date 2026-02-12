@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "data": {
+    "days": 365,
+    "interval": "1h"
+  },
+  "cost": {
+    "turnover_cost_bps": 2.0,
+    "use_cost_deviation_events": false,
+    "use_cost_deviation_report": false,
+    "use_m5_exec_quality_report": false,
+    "use_exec_quality_daily_penalty": false,
+    "max_turnover_cost_bps": 30.0
+  },
+  "grid": {
+    "fast_windows": [12, 24, 36],
+    "slow_windows": [48, 72, 120],
+    "min_spread_bps_for_entry": [0.0, 2.0]
+  },
+  "constraints": {
+    "min_trades": 3,
+    "max_drawdown_abs": 0.7,
+    "min_symbols_global": 4,
+    "min_ann_log_return": 0.0,
+    "min_sharpe": 0.0,
+    "max_turnover_per_year": 1200.0,
+    "max_trades_per_year": 12000,
+    "max_ann_log_return_std": 0.6
+  },
+  "score": {
+    "mode": "project_v2",
+    "weights": {
+      "ann_log_return": 1.0,
+      "sharpe": 0.1,
+      "max_drawdown": 0.8,
+      "turnover_per_year": 0.0,
+      "trades_per_year": 0.0,
+      "ann_log_return_std": 0.3,
+      "coverage": 0.3
+    },
+    "caps": {
+      "ann_log_return_abs": 1.2
+    }
+  },
+  "report": {
+    "topk_params": 8,
+    "topk_per_symbol": 4
+  }
+}

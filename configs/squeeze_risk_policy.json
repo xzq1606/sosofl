@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "mode": "observe",
+  "inputs": {
+    "whitelist_csv": "universe_governance_whitelist.csv",
+    "lookback_days": 14,
+    "interval": "1h",
+    "max_symbols": 30
+  },
+  "constraints": {
+    "single_bar_up_cap": 0.06,
+    "return_std_cap": 0.05,
+    "fail_risky_symbols": 5
+  },
+  "actions": {
+    "warn_action": "HOLD_UPGRADE",
+    "fail_action": "REDUCE_POSITION_SIZE"
+  }
+}
+

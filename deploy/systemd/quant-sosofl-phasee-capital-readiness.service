@@ -1,0 +1,18 @@
+[Unit]
+Description=QuantSoSoFl Phase E Capital Readiness Report (15m)
+
+[Service]
+Type=oneshot
+WorkingDirectory=/opt/quant-sosofl
+EnvironmentFile=-/etc/quant-sosofl/env.phase_e
+Environment=PYTHONDONTWRITEBYTECODE=1
+ExecStart=/usr/bin/flock -n /var/lib/quant-sosofl/phase_e_locks/capital_readiness.systemd.lock /opt/quant-sosofl/.venv/bin/python -m tools.capital_readiness_report --output-dir /var/lib/quant-sosofl/phase_e_current --cfg /opt/quant-sosofl/configs/capital_readiness_policy.json
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectHome=true
+ProtectSystem=strict
+ReadWritePaths=/var/lib/quant-sosofl
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target

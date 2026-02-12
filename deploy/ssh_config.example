@@ -1,0 +1,14 @@
+Host quant-sosofl-server
+  HostName <PUBLIC_IP_OR_DNS>
+  User quantmcp
+  IdentityFile <ABS_PATH_TO_PEM>
+  IdentitiesOnly yes
+  BatchMode yes
+  PreferredAuthentications publickey
+  PubkeyAuthentication yes
+  IPQoS throughput
+  ServerAliveInterval 5
+  ServerAliveCountMax 2
+  KexAlgorithms curve25519-sha256
+  HostKeyAlgorithms ssh-ed25519
+  StrictHostKeyChecking accept-new

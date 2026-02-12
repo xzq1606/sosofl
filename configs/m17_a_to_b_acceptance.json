@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "stability": {
+    "required_consecutive_days": 3,
+    "field": "gate_ok",
+    "require_calendar_consecutive": true
+  },
+  "alerts": {
+    "critical_alerts_cap": 0
+  },
+  "risk_events": {
+    "halt_transitions_cap_per_day": 0,
+    "only_reduce_transitions_cap_per_day": 2
+  },
+  "executor_events": {
+    "require_non_empty": true
+  }
+}

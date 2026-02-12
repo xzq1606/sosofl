@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "mode": "observe",
+  "inputs": {
+    "snapshot_prefer": "live_pnl_snapshot.jsonl",
+    "lookback_snapshots": 240
+  },
+  "constraints": {
+    "max_negative_frac": 0.25,
+    "max_sign_flips": 6,
+    "p10_bps_floor": -8.0
+  },
+  "actions": {
+    "warn_action": "HOLD_UPGRADE",
+    "fail_action": "REDUCE_POSITION_SIZE"
+  }
+}
+

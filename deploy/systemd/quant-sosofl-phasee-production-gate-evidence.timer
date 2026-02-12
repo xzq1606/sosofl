@@ -1,0 +1,11 @@
+[Unit]
+Description=QuantSoSoFl Phase E Production Gate Evidence Timer
+
+[Timer]
+OnBootSec=4min
+OnUnitActiveSec=5min
+Unit=quant-sosofl-phasee-production-gate-evidence.service
+
+[Install]
+WantedBy=timers.target
+

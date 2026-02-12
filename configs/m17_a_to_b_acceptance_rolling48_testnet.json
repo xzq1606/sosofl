@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "window_mode": "rolling",
+  "window_hours": 48,
+  "max_critical": 9999,
+  "max_halt": 0,
+  "max_only_reduce": 10,
+  "ignore_only_reduce_reason_prefixes": ["ops_pause"],
+  "ignore_only_reduce_reason_substrings": ["FORCED", "connectivity_failed", "api_fetch_failed:PROBE_TIMEOUT"],
+  "require_latest_gate_ok": true,
+  "executor_events": {
+    "require_non_empty": true,
+    "min_events_in_window": 2,
+    "min_span_minutes": 30,
+    "require_recent_minutes": 30
+  },
+  "statistics": {
+    "enabled": false,
+    "lookback_days": 14,
+    "min_days": 10,
+    "min_sharpe_ann_proxy": 0.0,
+    "min_dsr_prob_sr_gt_0_proxy": 0.55
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "m6_cfg": "configs/m6_acceptance_24h.json",
+  "fast_gate_quick": false,
+  "watch_interval_sec": 60,
+  "env": {
+    "SHORT_ONLY_ENFORCE": "1"
+  }
+}

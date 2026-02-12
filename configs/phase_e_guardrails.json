@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "items": {
+    "healthcheck": {
+      "path": "healthcheck.json",
+      "ts_field": "ts_ms",
+      "max_age_sec": 900,
+      "required_fields": [
+        "pause_entries",
+        "policy_hash"
+      ]
+    },
+    "error_budget": {
+      "path": "error_budget_report.json",
+      "ts_field": "ts_ms",
+      "max_age_sec": 3600,
+      "required_fields": [
+        "freeze_change"
+      ]
+    },
+    "capital_readiness": {
+      "path": "capital_readiness_report.json",
+      "ts_field": "ts_ms",
+      "max_age_sec": 3600,
+      "required_fields": [
+        "decision"
+      ]
+    },
+    "exec_quality_redline": {
+      "path": "exec_quality_redline_report.json",
+      "ts_field": "ts_ms",
+      "max_age_sec": 7200,
+      "required_fields": [
+        "ok"
+      ]
+    },
+    "cost_deviation_redline": {
+      "path": "cost_deviation_redline_report.json",
+      "ts_field": "ts_ms",
+      "max_age_sec": 7200,
+      "required_fields": [
+        "ok"
+      ]
+    }
+  }
+}
+

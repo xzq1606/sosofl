@@ -1,0 +1,13 @@
+[Unit]
+Description=QuantSoSoFl Phase E Pipeline Controller Timer
+
+[Timer]
+OnBootSec=5min
+OnUnitActiveSec=2h
+Persistent=true
+RandomizedDelaySec=3min
+AccuracySec=1min
+Unit=quant-sosofl-phasee-pipeline-controller.service
+
+[Install]
+WantedBy=timers.target

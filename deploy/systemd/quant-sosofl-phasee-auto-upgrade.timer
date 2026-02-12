@@ -1,0 +1,11 @@
+[Unit]
+Description=QuantSoSoFl Phase E Auto Upgrade Timer
+
+[Timer]
+OnBootSec=2min
+OnUnitActiveSec=60s
+Unit=quant-sosofl-phasee-auto-upgrade.service
+
+[Install]
+WantedBy=timers.target
+

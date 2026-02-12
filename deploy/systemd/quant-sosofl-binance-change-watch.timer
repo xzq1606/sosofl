@@ -1,0 +1,10 @@
+[Unit]
+Description=QuantSoSoFl Binance Change Watch Timer
+
+[Timer]
+OnCalendar=daily
+Persistent=true
+RandomizedDelaySec=600
+
+[Install]
+WantedBy=timers.target

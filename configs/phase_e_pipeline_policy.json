@@ -1,0 +1,364 @@
+{
+  "version": 1,
+  "default_stage": "LIVE",
+  "stages": {
+    "RESEARCH": {
+      "refresh": {
+        "screening_cfg": "configs/strategy_screening_policy_research.json",
+        "publish": false,
+        "max_positions": 3
+      },
+      "gates": {
+        "continuity": {
+          "enabled": false,
+          "enforce": false,
+          "income_stale_cap_sec": 43200,
+          "enforce_on_codes": ["income_cursor_missing", "income_cursor_stale"]
+        },
+        "alpha_canary": {
+          "cfg": "configs/alpha_canary_gate_policy_research.json"
+        },
+        "pump_fade": {
+          "enabled": false,
+          "cfg": "configs/pump_fade_gate_policy.json"
+        },
+        "tail_risk": {
+          "enabled": false,
+          "cfg": "configs/tail_risk_gate_policy.json"
+        },
+        "shadow_cc": {
+          "enabled": false,
+          "cfg": "configs/shadow_cc_gate_policy.json"
+        },
+        "exec_quality_redline": {
+          "enabled": false,
+          "cfg": "configs/exec_quality_redline_policy_research.json"
+        },
+        "cost_deviation_redline": {
+          "enabled": false,
+          "cfg": "configs/cost_deviation_redline_policy_research.json"
+        },
+        "roi_baseline": {
+          "enabled": false,
+          "cfg": "configs/roi_baseline_gate_policy_live.json"
+        }
+      },
+      "actions": {
+        "apply_rollback": false,
+        "apply_upgrade": false,
+        "pause_entries_on_no_go": false,
+        "write_alert_on_no_go": false
+      },
+      "contracts": {
+        "enabled": false
+      },
+      "upgrade": {
+        "enabled": false
+      }
+    },
+    "LIVE": {
+      "refresh": {
+        "screening_cfg": "configs/strategy_screening_policy_live.json",
+        "publish": true
+      },
+      "gates": {
+        "continuity": {
+          "enabled": true,
+          "enforce": true,
+          "income_stale_cap_sec": 43200,
+          "enforce_on_codes": ["income_cursor_missing", "income_cursor_stale"]
+        },
+        "alpha_canary": {
+          "cfg": "configs/alpha_canary_gate_policy_live.json"
+        },
+        "pump_fade": {
+          "enabled": true,
+          "cfg": "configs/pump_fade_gate_policy.json"
+        },
+        "tail_risk": {
+          "enabled": true,
+          "cfg": "configs/tail_risk_gate_policy.json"
+        },
+        "shadow_cc": {
+          "enabled": false,
+          "cfg": "configs/shadow_cc_gate_policy.json"
+        },
+        "exec_quality_redline": {
+          "enabled": true,
+          "cfg": "configs/exec_quality_redline_policy_live.json"
+        },
+        "cost_deviation_redline": {
+          "enabled": true,
+          "cfg": "configs/cost_deviation_redline_policy_live.json"
+        },
+        "roi_baseline": {
+          "enabled": true,
+          "cfg": "configs/roi_baseline_gate_policy_live.json"
+        },
+        "research_guardrails": {
+          "enabled": true,
+          "cfg": "configs/research_guardrails_policy.json"
+        },
+        "data_quality": {
+          "enabled": true,
+          "cfg": "configs/data_quality_policy.json"
+        },
+        "squeeze_risk": {
+          "enabled": true,
+          "cfg": "configs/squeeze_risk_policy.json"
+        },
+        "funding_risk": {
+          "enabled": true,
+          "cfg": "configs/funding_risk_policy.json"
+        },
+        "liquidity_gate": {
+          "enabled": true,
+          "cfg": "configs/liquidity_gate_policy.json"
+        },
+        "risk_budget": {
+          "enabled": true,
+          "cfg": "configs/risk_budget_policy.json"
+        },
+        "position_risk": {
+          "enabled": true,
+          "cfg": "configs/position_risk_policy.json"
+        },
+        "concentration_budget": {
+          "enabled": true,
+          "cfg": "configs/concentration_budget_policy.json"
+        },
+        "plan_feasibility": {
+          "enabled": true,
+          "cfg": "configs/plan_feasibility_policy.json"
+        },
+        "concentration_sizing": {
+          "enabled": false,
+          "cfg": "configs/concentration_sizing_policy.json"
+        },
+        "capacity_sensitivity": {
+          "enabled": true,
+          "cfg": "configs/capacity_sensitivity_policy.json"
+        }
+      }
+    },
+    "TESTNET": {
+      "budgets": {
+        "freeze": {
+          "ignore_error_budget_freeze": true
+        }
+      },
+      "hard_gates": {
+        "only_reduce": {
+          "enabled": true,
+          "window_hours": 24,
+          "enforce": false
+        }
+      },
+      "gates": {
+        "continuity": {
+          "enabled": true,
+          "enforce": false,
+          "income_stale_cap_sec": 31536000,
+          "enforce_on_codes": ["income_cursor_missing", "income_cursor_stale"]
+        },
+        "alpha_canary": {
+          "cfg": "configs/alpha_canary_gate_policy_live.json",
+          "enforce": false
+        },
+        "pump_fade": {
+          "enabled": true,
+          "cfg": "configs/pump_fade_gate_policy.json",
+          "enforce": false
+        },
+        "tail_risk": {
+          "enabled": true,
+          "cfg": "configs/tail_risk_gate_policy.json",
+          "enforce": false
+        },
+        "exec_quality_redline": {
+          "enabled": true,
+          "cfg": "configs/exec_quality_redline_policy_testnet.json",
+          "enforce": false
+        },
+        "cost_deviation_redline": {
+          "enabled": true,
+          "cfg": "configs/cost_deviation_redline_policy_testnet.json",
+          "enforce": false
+        },
+        "roi_baseline": {
+          "enabled": true,
+          "cfg": "configs/roi_baseline_gate_policy_live.json",
+          "enforce": false
+        },
+        "plan_feasibility": {
+          "enabled": true,
+          "cfg": "configs/plan_feasibility_policy.json",
+          "enforce": false
+        }
+      },
+      "upgrade": {
+        "enforce_capital_readiness": false
+      }
+    }
+  },
+  "hard_gates": {
+    "reconciliation": {
+      "enabled": true
+    },
+    "only_reduce": {
+      "enabled": true,
+      "window_hours": 24
+    }
+  },
+  "precheck": {
+    "require_health_fresh": true,
+    "max_health_age_sec": 900,
+    "require_execution_plan_present": true
+  },
+  "refresh": {
+    "enabled": true,
+    "screening_cfg": "configs/strategy_screening_policy_live.json",
+    "whitelist_csv": "configs/whitelists/universe_active.csv",
+    "base_alpha_cfg": "configs/directional_short_perp_plan_gen.json",
+    "plan_publish_alpha_cfg": "configs/directional_short_perp_plan_gen.json",
+    "max_positions": 10,
+    "publish": true
+  },
+  "gates": {
+    "continuity": {
+      "enabled": true,
+      "enforce": true,
+      "income_stale_cap_sec": 43200,
+      "enforce_on_codes": ["income_cursor_missing", "income_cursor_stale"]
+    },
+    "alpha_canary": {
+      "enabled": true,
+      "cfg": "configs/alpha_canary_gate_policy_live.json",
+      "write_report": true
+    },
+    "pump_fade": {
+      "enabled": true,
+      "cfg": "configs/pump_fade_gate_policy.json",
+      "write_report": true
+    },
+    "tail_risk": {
+      "enabled": true,
+      "cfg": "configs/tail_risk_gate_policy.json",
+      "write_report": true
+    },
+    "shadow_cc": {
+      "enabled": false,
+      "cfg": "configs/shadow_cc_gate_policy.json",
+      "write_report": true,
+      "enforce": false
+    },
+    "exec_quality_redline": {
+      "enabled": true,
+      "cfg": "configs/exec_quality_redline_policy_live.json",
+      "enforce": true
+    },
+    "cost_deviation_redline": {
+      "enabled": true,
+      "cfg": "configs/cost_deviation_redline_policy_live.json",
+      "enforce": false
+    },
+    "profitability": {
+      "enabled": true,
+      "cfg": "configs/m14_acceptance.json"
+    },
+    "notional_scaler": {
+      "enabled": true,
+      "cfg": "configs/notional_scaler_policy.json"
+    },
+    "roi_baseline": {
+      "enabled": true,
+      "cfg": "configs/roi_baseline_gate_policy_live.json"
+    },
+    "research_guardrails": {
+      "enabled": true,
+      "cfg": "configs/research_guardrails_policy.json"
+    },
+    "data_quality": {
+      "enabled": true,
+      "cfg": "configs/data_quality_policy.json"
+    },
+    "jsonl_budget": {
+      "enabled": true,
+      "cfg": "configs/jsonl_budget_policy.json"
+    },
+    "squeeze_risk": {
+      "enabled": true,
+      "cfg": "configs/squeeze_risk_policy.json"
+    },
+    "funding_risk": {
+      "enabled": true,
+      "cfg": "configs/funding_risk_policy.json"
+    },
+    "liquidity_gate": {
+      "enabled": true,
+      "cfg": "configs/liquidity_gate_policy.json"
+    },
+    "risk_budget": {
+      "enabled": true,
+      "cfg": "configs/risk_budget_policy.json"
+    },
+    "position_risk": {
+      "enabled": true,
+      "cfg": "configs/position_risk_policy.json"
+    },
+    "concentration_budget": {
+      "enabled": true,
+      "cfg": "configs/concentration_budget_policy.json"
+    },
+    "plan_feasibility": {
+      "enabled": true,
+      "cfg": "configs/plan_feasibility_policy.json"
+    },
+    "concentration_sizing": {
+      "enabled": false,
+      "cfg": "configs/concentration_sizing_policy.json"
+    },
+    "capacity_sensitivity": {
+      "enabled": true,
+      "cfg": "configs/capacity_sensitivity_policy.json"
+    }
+  },
+  "contracts": {
+    "enabled": true,
+    "cfg": "configs/phase_e_artifact_contracts.json",
+    "min_alert_interval_sec": 1800
+  },
+  "guardrails": {
+    "enabled": true,
+    "cfg": "configs/phase_e_guardrails.json"
+  },
+  "actions": {
+    "apply_rollback": false,
+    "apply_upgrade": true,
+    "auto_apply_upgrade": false,
+    "apply_promote": false,
+    "auto_apply_promote": false,
+    "pause_entries_on_no_go": true,
+    "write_alert_on_no_go": true,
+    "write_alert_on_go": false
+  },
+  "promote": {
+    "enabled": false,
+    "required_consecutive": 3,
+    "gate_max_age_sec": 21600,
+    "shadow_cc_gate_cfg": "configs/shadow_cc_gate_policy.json",
+    "refresh_now": false
+  },
+  "budgets": {
+    "freeze": {
+      "suppress_publish_on_freeze": true,
+      "block_upgrade_on_freeze": true
+    }
+  },
+  "upgrade": {
+    "enabled": true,
+    "required_consecutive": 8,
+    "max_age_sec": 10800,
+    "require_capital_readiness_decisions": ["ALLOW_TINY", "ALLOW_SMALL"]
+  }
+}

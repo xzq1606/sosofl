@@ -1,0 +1,21 @@
+[Unit]
+Description=QuantSoSoFl Phase E Production Gate
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=/opt/quant-sosofl
+EnvironmentFile=-/etc/quant-sosofl/env.phase_e
+Environment=PYTHONDONTWRITEBYTECODE=1
+Environment=PHASEE_PRODUCTION_GATE_PROFILE=rollout_300
+ExecStart=/usr/bin/flock -n /var/lib/quant-sosofl/phase_e_locks/production_gate.systemd.lock /bin/bash -lc '/opt/quant-sosofl/.venv/bin/python -m tools.production_gate --profile "${PHASEE_PRODUCTION_GATE_PROFILE:-rollout_300}"'
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectHome=true
+ProtectSystem=strict
+ReadWritePaths=/var/lib/quant-sosofl
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target

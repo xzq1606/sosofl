@@ -1,0 +1,140 @@
+{
+  "version": 1,
+  "contracts": [
+    {
+      "name": "healthcheck",
+      "path": "healthcheck.json",
+      "max_age_sec": 900,
+      "ts_field": "ts_ms",
+      "required_fields": ["pause_entries", "policy_hash"]
+    },
+    {
+      "name": "status_snapshot",
+      "path": "status_snapshot.json",
+      "max_age_sec": 3600,
+      "ts_field": "ts_ms",
+      "required_fields": ["ok"]
+    },
+    {
+      "name": "error_budget",
+      "path": "error_budget_report.json",
+      "max_age_sec": 172800,
+      "ts_field": "ts_ms",
+      "required_fields": ["freeze_change", "windows"]
+    },
+    {
+      "name": "capital_readiness",
+      "path": "capital_readiness_report.json",
+      "max_age_sec": 3600,
+      "ts_field": "ts_ms",
+      "required_fields": ["decision", "ok"]
+    },
+    {
+      "name": "pipeline_report",
+      "path": "pipeline_report.json",
+      "max_age_sec": 7200,
+      "ts_field": "ts_ms",
+      "required_fields": ["ok", "freeze_change", "reasons"]
+    },
+    {
+      "name": "decision_bundle",
+      "path": "decision_bundle.json",
+      "max_age_sec": 7200,
+      "ts_field": "ts_ms",
+      "required_fields": ["decision", "action", "reasons", "refs"]
+    },
+    {
+      "name": "ops_state",
+      "path": "ops_state.json",
+      "max_age_sec": 172800,
+      "ts_field": "ts_ms",
+      "required_fields": ["pause_entries"]
+    },
+    {
+      "name": "weekly_profit_review",
+      "path": "weekly_profit_review.json",
+      "optional": true,
+      "max_age_sec": 1209600,
+      "ts_field": "ts_ms",
+      "required_fields": ["ok"]
+    },
+    {
+      "name": "cost_deviation",
+      "path": "cost_deviation_report.json",
+      "max_age_sec": 172800,
+      "ts_field": "ts_ms",
+      "required_fields": ["ok"]
+    },
+    {
+      "name": "daily_attribution",
+      "path": "daily_attribution.json",
+      "max_age_sec": 172800,
+      "ts_field": "ts_ms",
+      "required_fields": ["ok", "coverage"]
+    },
+    {
+      "name": "pump_fade_canary",
+      "path": "pump_fade_canary.json",
+      "optional": true,
+      "max_age_sec": 1209600,
+      "ts_field": "ts_ms",
+      "required_fields": ["schema", "results"]
+    },
+    {
+      "name": "pump_fade_stability_matrix",
+      "path": "pump_fade_stability_matrix.json",
+      "optional": true,
+      "max_age_sec": 1209600,
+      "ts_field": "ts_ms",
+      "required_fields": ["schema", "matrix", "inputs", "universes"]
+    },
+    {
+      "name": "risk_budget_report",
+      "path": "risk_budget_report.json",
+      "optional": true,
+      "max_age_sec": 7200,
+      "ts_field": "ts_ms",
+      "required_fields": ["schema", "status", "mode", "metrics"]
+    },
+    {
+      "name": "position_risk_report",
+      "path": "position_risk_report.json",
+      "optional": true,
+      "max_age_sec": 7200,
+      "ts_field": "ts_ms",
+      "required_fields": ["schema", "status", "mode", "metrics"]
+    },
+    {
+      "name": "concentration_budget_report",
+      "path": "concentration_budget_report.json",
+      "optional": true,
+      "max_age_sec": 7200,
+      "ts_field": "ts_ms",
+      "required_fields": ["schema", "status", "mode", "metrics"]
+    },
+    {
+      "name": "concentration_budget_after_sizing_report",
+      "path": "concentration_budget_after_sizing_report.json",
+      "optional": true,
+      "max_age_sec": 7200,
+      "ts_field": "ts_ms",
+      "required_fields": ["schema", "status", "mode", "metrics"]
+    },
+    {
+      "name": "concentration_sizing_report",
+      "path": "concentration_sizing_report.json",
+      "optional": true,
+      "max_age_sec": 7200,
+      "ts_field": "ts_ms",
+      "required_fields": ["schema", "status", "mode", "before", "after"]
+    },
+    {
+      "name": "capacity_sensitivity_report",
+      "path": "capacity_sensitivity_report.json",
+      "optional": true,
+      "max_age_sec": 7200,
+      "ts_field": "ts_ms",
+      "required_fields": ["schema", "status", "mode", "baseline", "scenarios"]
+    }
+  ]
+}

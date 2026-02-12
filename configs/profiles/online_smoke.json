@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "m6_cfg": "configs/m6_acceptance_dev_quick.json",
+  "fast_gate_quick": false,
+  "watch_interval_sec": 60,
+  "require_m5": false,
+  "require_m6": false,
+  "require_m10": true,
+  "m10_cfg": "configs/m10_acceptance_online_smoke.json",
+  "env": {
+    "EXECUTOR_MODE": "LIVE",
+    "BINANCE_TESTNET": "1",
+    "PRODUCTION_GATE_BOOTSTRAP_LOOPS": "8",
+    "PRODUCTION_GATE_BOOTSTRAP_LOOP_SECONDS": "10"
+  }
+}

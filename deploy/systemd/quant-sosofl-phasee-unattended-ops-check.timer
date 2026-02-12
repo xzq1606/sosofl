@@ -1,0 +1,13 @@
+[Unit]
+Description=QuantSoSoFl Phase E Unattended Ops Heartbeat Timer
+
+[Timer]
+OnBootSec=6min
+OnUnitActiveSec=15min
+Persistent=true
+RandomizedDelaySec=2min
+AccuracySec=1min
+Unit=quant-sosofl-phasee-unattended-ops-check.service
+
+[Install]
+WantedBy=timers.target

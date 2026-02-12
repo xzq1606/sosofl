@@ -1,0 +1,18 @@
+[Unit]
+Description=QuantSoSoFl Phase E Daily Status
+
+[Service]
+Type=oneshot
+WorkingDirectory=/opt/quant-sosofl
+EnvironmentFile=-/etc/quant-sosofl/env.phase_e
+Environment=PYTHONDONTWRITEBYTECODE=1
+ExecStart=/usr/bin/flock -n /var/lib/quant-sosofl/phase_e_locks/daily_status.systemd.lock /opt/quant-sosofl/.venv/bin/python -m tools.daily_status --output-dir /var/lib/quant-sosofl/phase_e_current
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectHome=true
+ProtectSystem=strict
+ReadWritePaths=/var/lib/quant-sosofl
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target

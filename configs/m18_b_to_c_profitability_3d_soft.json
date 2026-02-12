@@ -1,0 +1,9 @@
+{
+  "note": "soft checkpoint only; non-blocking via phase_e_profitability_soft_gate",
+  "soft_profitability": {
+    "days": 3,
+    "min_sum_net_income": 0.0,
+    "require_no_halt": true,
+    "alert_on_fail": true
+  }
+}

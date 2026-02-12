@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "mode": "observe",
+  "inputs": {
+    "strategy_screening_report": "strategy_screening_report.json"
+  },
+  "constraints": {
+    "min_symbols_global": 5,
+    "min_sharpe_avg": 0.8,
+    "max_ann_log_return_std": 1.2,
+    "min_return_stability_ratio": 0.3,
+    "max_selection_spread_sharpe": 1.5,
+    "selection_spread_min_candidates": 50
+  },
+  "actions": {
+    "warn_action": "HOLD_UPGRADE",
+    "fail_action": "HOLD_UPGRADE"
+  }
+}
+

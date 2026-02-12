@@ -1,0 +1,11 @@
+[Unit]
+Description=QuantSoSoFl Mainnet Daily Pipeline Timer
+
+[Timer]
+OnCalendar=*-*-* 00:35:00
+Persistent=true
+RandomizedDelaySec=600
+Unit=quant-sosofl-mainnet-daily-pipeline.service
+
+[Install]
+WantedBy=timers.target

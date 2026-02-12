@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "max_age_sec": 21600,
+  "min_jaccard_go": 0.55,
+  "min_jaccard_caution": 0.4,
+  "max_hhi_delta_caution": 0.08,
+  "max_hhi_delta_no_go": 0.15,
+  "max_positions_delta_no_go": 6
+}
+

@@ -1,0 +1,25 @@
+{
+  "live_pnl_daily_csv": "live_pnl_daily.csv",
+  "window_days": 7,
+  "min_days": 3,
+  "require_pnl_csv": false,
+  "max_total_notional": null,
+  "high_risk": {
+    "max_drawdown_abs_gt": null,
+    "max_drawdown_pct_of_max_notional_gt": 6.0,
+    "worst_day_net_income_lt": null,
+    "max_consecutive_loss_days_gt": 3
+  },
+  "caution": {
+    "max_drawdown_abs_gt": null,
+    "max_drawdown_pct_of_max_notional_gt": 3.0,
+    "worst_day_net_income_lt": null,
+    "max_consecutive_loss_days_gt": 2
+  },
+  "decision_weight_mult": {
+    "go": 1.0,
+    "caution": 0.5,
+    "no_go": 0.0
+  }
+}
+

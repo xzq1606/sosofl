@@ -1,0 +1,11 @@
+[Unit]
+Description=QuantSoSoFl Phase E Error Budget Timer
+
+[Timer]
+OnBootSec=2min
+OnUnitActiveSec=15min
+Unit=quant-sosofl-phasee-error-budget.service
+
+[Install]
+WantedBy=timers.target
+

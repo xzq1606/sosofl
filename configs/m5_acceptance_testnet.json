@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "gates": {
+    "max_snapshot_age_sec": 180,
+    "require_recon_severity": ["OK"],
+    "require_risk_mode": ["NORMAL"],
+    "require_pause_entries": false,
+    "require_api_ok": true,
+    "max_positions_count": 50,
+    "max_total_notional": 5000.0,
+    "min_income_24h_net": -1.0e18
+  },
+  "strategy": {
+    "top_n": 10,
+    "min_whitelist_90d": 1,
+    "min_overlap_whitelist_30d_90d": 0,
+    "min_top_90d_median_return": -1.0,
+    "top_overlap_k": 20,
+    "min_top_overlap_30d_90d": 3
+  },
+  "exec_quality": {
+    "require_report": true,
+    "min_fills": 0,
+    "min_fill_rate": 0.0,
+    "max_cancel_rate": 1.0,
+    "max_mean_adverse_slippage_bps": 1.0e9,
+    "max_p90_adverse_slippage_bps": 1.0e9
+  },
+  "drills": {
+    "require_results": true
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "profiles": [
+    "rollout_100",
+    "rollout_300",
+    "rollout_800",
+    "rollout_1k",
+    "rollout_2k",
+    "rollout_5k",
+    "rollout_15k",
+    "rollout_25k"
+  ]
+}

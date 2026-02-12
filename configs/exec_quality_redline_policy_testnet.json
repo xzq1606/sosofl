@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "lookback_days": 3,
+  "min_days": 1,
+  "min_orders_for_rate": 100,
+  "limits": {
+    "timeout_rate_p90_max": 0.05,
+    "order_error_rate_p90_max": 0.2,
+    "cancel_timeout_rate_p90_max": 0.03,
+    "stop_dup_unconf_rate_p90_max": 0.05
+  }
+}

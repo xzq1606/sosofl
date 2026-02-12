@@ -1,0 +1,11 @@
+[Unit]
+Description=QuantSoSoFl Phase E Strategy Refresh Timer
+
+[Timer]
+OnBootSec=7min
+OnUnitActiveSec=6h
+Unit=quant-sosofl-phasee-strategy-refresh.service
+
+[Install]
+WantedBy=timers.target
+

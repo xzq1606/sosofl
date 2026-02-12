@@ -1,0 +1,22 @@
+[Unit]
+Description=QuantSoSoFl Binance Change Watch
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=/opt/quant-sosofl
+EnvironmentFile=/etc/quant-sosofl/env
+Environment=PYTHONDONTWRITEBYTECODE=1
+ExecStart=/usr/bin/flock -n /var/lib/quant-sosofl/binance_change_watch.systemd.lock /opt/quant-sosofl/.venv/bin/python -m tools.binance_change_watch
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectHome=true
+ProtectSystem=strict
+ReadWritePaths=/opt/quant-sosofl/reports
+UMask=0077
+ReadWritePaths=/var/lib/quant-sosofl
+[Install]
+
+[Install]
+WantedBy=multi-user.target

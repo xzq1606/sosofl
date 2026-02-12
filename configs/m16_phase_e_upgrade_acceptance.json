@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "stability": {
+    "required_consecutive_days": 5,
+    "field": "gate_ok",
+    "require_calendar_consecutive": true
+  },
+  "exec_quality": {
+    "error_rate_cap": 0.01,
+    "slippage_mean_bps_cap": 10.0,
+    "min_exec_samples": 20
+  },
+  "risk_events": {
+    "only_reduce_transitions_cap": 2,
+    "halt_transitions_cap": 0,
+    "window": "utc_day"
+  },
+  "pump_fade_gate": {
+    "enabled": true,
+    "path": "pump_fade_gate_report.json"
+  },
+  "production_gate": {
+    "required_consecutive_ok_runs": 4,
+    "require_profile_match": false
+  },
+  "execute_plan_confirmation": {
+    "enabled": true,
+    "max_age_sec": 86400,
+    "require_dry_run_false": true,
+    "require_mode_in": [
+      "TESTNET_LIVE",
+      "LIVE",
+      "PROD",
+      "PRODUCTION"
+    ]
+  },
+  "freshness": {
+    "enabled": false,
+    "max_age_sec_by_path": {
+      "healthcheck.json": 180,
+      "decision_bundle.json": 600
+    }
+  }
+}

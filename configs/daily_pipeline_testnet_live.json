@@ -1,0 +1,104 @@
+{
+  "rank": {
+    "topn": 20,
+    "days": 90,
+    "days_list": [90, 30],
+    "stability_filters": {
+      "min_trade_count_30d": 10,
+      "max_dd_abs_30d": 0.3,
+      "min_return_30d": 0.0,
+      "min_pnl_to_dd_30d": 0.0,
+      "min_cost_adj_return_30d": 0.0
+    },
+    "days_overrides": {
+      "30": {
+        "min_trades": 20,
+        "max_dd_abs": 0.35,
+        "min_return": 0.0,
+        "min_pnl_to_dd": 0.0
+      }
+    },
+    "execution_mode": "dynamic",
+    "min_trades": 60,
+    "max_dd_abs": 0.25,
+    "min_return": 0.05,
+    "min_pnl_to_dd": 0.25
+  },
+  "plan": {
+    "days": 7,
+    "base_capital": 10000,
+    "min_capital": 2000,
+    "max_capital": 20000
+  },
+  "instructions": {
+    "lookback_days": 7,
+    "atr_window": 48,
+    "atr_stop_mult": 3.0,
+    "leverage": 1.0,
+    "max_positions": 3,
+    "total_capital_budget": 10000,
+    "allocation_mode": "atr_equal_risk",
+    "maker_prob_threshold": 0.6,
+    "entry_offset_bps": 1.0,
+    "fallback_offset_bps": 2.0,
+    "post_only_timeout_hours": 2
+  },
+  "execution": {
+    "max_requotes": 3,
+    "requote_step_bps": 0.5,
+    "max_slippage_bps": 3.0,
+    "fallback_mode": "LIMIT_THEN_MARKET"
+  },
+  "signals": {
+    "pump_fade_canary": {
+      "enabled": true,
+      "days": 60,
+      "interval": "4h",
+      "top_volume_n": 80,
+      "pump_lookback": 12,
+      "pump_threshold": 0.12,
+      "fade_threshold": 0.12,
+      "recency_bars": 168,
+      "cost_bps_roundtrip": 8.0,
+      "min_edge_score": 30.0,
+      "min_pump_fade_score": 60.0,
+      "max_regime_risk_score": 70.0,
+      "max_funding_pay_rate": 0.00015
+    },
+    "pump_fade_stability_matrix": {
+      "enabled": true,
+      "topn": 20,
+      "high_vol_n": 0,
+      "high_vol_source_mult": 4,
+      "days": 365,
+      "intervals": ["4h", "1d"],
+      "folds": 6,
+      "dynamic_execution": true,
+      "stop_bps_sim": 0.0,
+      "pump_lookback": 12,
+      "pump_threshold": 0.12,
+      "fade_threshold": 0.12,
+      "score_threshold": 60.0,
+      "hold_bars": 12,
+      "recency_bars": 24,
+      "leverage": 1.0,
+      "cost_levels": [8, 12, 20]
+    }
+  },
+  "executor": {
+    "mode": "live",
+    "testnet": true,
+    "confirm_live": "YES",
+    "use_user_data_ws": true,
+    "max_actions_per_run": 10,
+    "action_cooldown_seconds": 3,
+    "allow_external_orders": false,
+    "max_total_notional": 3000,
+    "require_stop_for_position": true,
+    "auto_attach_stop": true,
+    "cancel_on_plan_change": true,
+    "dry_run_advance": false,
+    "loop_seconds": 15,
+    "target_fill_ratio": 0.98
+  }
+}

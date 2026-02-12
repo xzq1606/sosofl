@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "m6_cfg": "configs/m6_acceptance_smoke.json",
+  "fast_gate_quick": false,
+  "watch_interval_sec": 60,
+  "require_execution_check": true,
+  "require_m10": true,
+  "require_m12": true,
+  "require_m15": true,
+  "m10_cfg": "configs/m10_acceptance.json",
+  "m12_cfg": "configs/m12_acceptance.json",
+  "m15_cfg": "configs/m15_directional_acceptance.json",
+  "env": {
+    "RISK_POLICY_PATH": "configs/risk_policies/risk_policy_rollout_50.json",
+    "STOP_BPS": "500"
+  }
+}
+

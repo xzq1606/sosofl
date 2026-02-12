@@ -1,0 +1,10 @@
+[Unit]
+Description=QuantSoSoFl Phase E Weekly Profit Review Timer
+
+[Timer]
+OnCalendar=Sun *-*-* 02:15:00
+Persistent=true
+Unit=quant-sosofl-phasee-weekly-profit-review.service
+
+[Install]
+WantedBy=timers.target

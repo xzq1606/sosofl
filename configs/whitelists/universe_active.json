@@ -1,0 +1,42 @@
+{
+  "matrix_csv": "E:/quant-sosofl/reports/param_sweep/fast_slow_sc4_sp20/run_1769616827140/24_72/backtests/profitability_symbol_matrix_1769616857688.csv",
+  "windows_in_csv": [
+    "[30d_ago,0d_ago]",
+    "[60d_ago,30d_ago]",
+    "[90d_ago,60d_ago]"
+  ],
+  "selected_windows": [
+    "[30d_ago,0d_ago]"
+  ],
+  "selected_kinds": [
+    "baseline",
+    "stress"
+  ],
+  "deny_symbols": [
+    "BCH/USDT",
+    "LTC/USDT"
+  ],
+  "selected_scenarios": [
+    {
+      "scenario": "base_90d_short_only_24_72_sc4_sp20",
+      "kind": "baseline"
+    },
+    {
+      "scenario": "stress_90d_short_only_24_72_fee10_slip10_sc4_sp20",
+      "kind": "stress"
+    }
+  ],
+  "n_common": 20,
+  "n_selected": 8,
+  "symbols": [
+    "ADA/USDT",
+    "ATOM/USDT",
+    "AVAX/USDT",
+    "BTC/USDT",
+    "DOGE/USDT",
+    "ETH/USDT",
+    "ICP/USDT",
+    "MATIC/USDT"
+  ],
+  "out_csv": "E:/quant-sosofl/configs/whitelists/universe_active.csv"
+}

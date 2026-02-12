@@ -1,0 +1,10 @@
+[Unit]
+Description=QuantSoSoFl Phase E Daily Status Timer
+
+[Timer]
+OnCalendar=*-*-* 09:05:00
+Persistent=true
+Unit=quant-sosofl-phasee-daily-status.service
+
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "mode": "observe",
+  "thresholds": {
+    "min_liquidation_distance_bps_warn": 200.0,
+    "min_liquidation_distance_bps_critical": 100.0
+  },
+  "actions": {
+    "warn_action": "HOLD_UPGRADE",
+    "fail_action": "HOLD_UPGRADE"
+  }
+}
+

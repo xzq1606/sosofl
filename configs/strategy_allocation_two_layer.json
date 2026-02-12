@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "strategies": {
+    "core": 0.8,
+    "pump_fade": 0.2
+  },
+  "exclusive_assignment": true,
+  "strategy_order": ["pump_fade", "core"],
+  "strategy_symbol_filters": {
+    "pump_fade": {
+      "require_col_gte": {
+        "PumpFadeEligible": 1
+      }
+    }
+  },
+  "risk_budget": {
+    "max_total_notional": 0.0,
+    "max_per_symbol_notional": 0.0
+  },
+  "max_per_strategy_notional": {}
+}

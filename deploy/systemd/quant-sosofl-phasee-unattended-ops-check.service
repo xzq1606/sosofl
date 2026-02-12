@@ -1,0 +1,19 @@
+[Unit]
+Description=QuantSoSoFl Phase E Unattended Ops Heartbeat (m19)
+
+[Service]
+Type=oneshot
+WorkingDirectory=/opt/quant-sosofl
+EnvironmentFile=-/etc/quant-sosofl/env.phase_e
+Environment=PYTHONDONTWRITEBYTECODE=1
+ExecStart=/usr/bin/flock -n /var/lib/quant-sosofl/phase_e_locks/unattended_ops.systemd.lock /opt/quant-sosofl/.venv/bin/python -m tools.m19_unattended_ops_check --output-dir /var/lib/quant-sosofl/phase_e_current --max-age-sec 2400 --write-alert
+SuccessExitStatus=0 2
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectHome=true
+ProtectSystem=strict
+ReadWritePaths=/var/lib/quant-sosofl
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target

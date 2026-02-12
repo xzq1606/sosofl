@@ -1,0 +1,11 @@
+[Unit]
+Description=QuantSoSoFl Phase E Alert Notifier Timer
+
+[Timer]
+OnCalendar=*-*-* *:*:00
+Persistent=true
+RandomizedDelaySec=20
+
+[Install]
+WantedBy=timers.target
+

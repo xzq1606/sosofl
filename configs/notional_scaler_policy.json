@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "profitability": {
+    "min_net_after_slippage_usdt": 0.0,
+    "max_drawdown_abs_usdt": null
+  }
+}
