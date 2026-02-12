@@ -1,0 +1,48 @@
+{
+  "schema": "llm_context_pack_index_v1",
+  "title": "Trae/GPT-5.2 Context Pack Index",
+  "topics": [
+    {
+      "topic": "entrypoints",
+      "files": ["docs/llm/context_pack.md", "docs/system_map.md", "docs/architecture.md"]
+    },
+    {
+      "topic": "truth_layer_outputs",
+      "files": ["docs/llm/context_pack.md", "docs/phase_e_artifacts_matrix.md", "docs/event_schema.md"]
+    },
+    {
+      "topic": "phasee_judge_and_rollout",
+      "files": [
+        "docs/llm/context_pack.md",
+        "docs/phase_e_rollout_runbook.md",
+        "docs/phase_e_auto_upgrade.md",
+        "docs/phase_e_control_plane_mutex.md"
+      ]
+    },
+    {
+      "topic": "profit_first",
+      "files": ["docs/profit_first_operating_model.md", "docs/prod_profit_rollout.md", "docs/profit_playbook.md"]
+    },
+    {
+      "topic": "quantctl",
+      "files": ["docs/quantctl.md", "docs/system_map.md"]
+    },
+    {
+      "topic": "server_acceptance",
+      "files": [
+        "docs/llm/context_pack.md",
+        "docs/server_acceptance_protocol.md",
+        "docs/server_deploy_verification_checklist.md",
+        "docs/handover/local_vs_server_diff.md"
+      ]
+    },
+    {
+      "topic": "safe_actions",
+      "files": [
+        "docs/llm/command_safety_matrix.md",
+        "docs/llm/context_pack.md",
+        "docs/doc_conventions.md"
+      ]
+    }
+  ]
+}

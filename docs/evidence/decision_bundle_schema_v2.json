@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "quant-sosofl/phase_e_decision_bundle.schema.v2",
+  "title": "Phase E Decision Bundle",
+  "type": "object",
+  "required": [
+    "schema",
+    "schema_version",
+    "signals_version",
+    "actions_version",
+    "ts_ms",
+    "decision",
+    "action",
+    "reasons",
+    "signals",
+    "suggested_actions",
+    "refs"
+  ],
+  "properties": {
+    "schema": { "type": "string" },
+    "schema_version": { "type": "integer" },
+    "signals_version": { "type": "integer" },
+    "actions_version": { "type": "integer" },
+    "ts_ms": { "type": "integer" },
+    "output_dir": { "type": ["string", "null"] },
+    "stage": { "type": ["string", "null"] },
+    "decision": { "type": "string", "enum": ["GO", "NO_GO", "FREEZE"] },
+    "action": { "type": "string", "enum": ["CONTINUE", "HOLD", "BLOCK"] },
+    "ok": { "type": "boolean" },
+    "freeze_change": { "type": "boolean" },
+    "reasons": { "type": "array", "items": { "type": "string" } },
+    "applied": { "type": "object" },
+    "signals": { "type": "object" },
+    "suggested_actions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["action", "reason"],
+        "properties": {
+          "action": { "type": "string" },
+          "reason": { "type": "string" },
+          "priority": { "type": "integer" },
+          "detail": { "type": "array", "items": { "type": "string" } },
+          "ref": { "type": "string" },
+          "guardrails": {
+            "type": "object",
+            "properties": {
+              "requires_apply": { "type": "boolean" },
+              "requires_gate_go": { "type": "boolean" }
+            },
+            "additionalProperties": true
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "refs": { "type": "object" }
+  },
+  "additionalProperties": true
+}
+

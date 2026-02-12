@@ -1,0 +1,27 @@
+{
+  "current": {
+    "plan_path": "/var/lib/quant-sosofl/phase_e_current/execution_plan_latest.csv",
+    "rows": 1,
+    "symbols": 1,
+    "weight_sum": 1.0
+  },
+  "staging": {
+    "plan_path": "/var/lib/quant-sosofl/phase_e_staging4/execution_plan_latest.csv",
+    "rows": 1,
+    "symbols": 1,
+    "weight_sum": 1.0
+  },
+  "symbols_added": [
+    {
+      "Symbol": "BCH/USDT",
+      "weight_stg": 1.0
+    }
+  ],
+  "symbols_removed": [
+    {
+      "Symbol": "BTC/USDT",
+      "weight_cur": 1.0
+    }
+  ],
+  "symbols_changed": []
+}

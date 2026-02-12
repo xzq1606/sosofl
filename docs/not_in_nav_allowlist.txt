@@ -1,0 +1,7 @@
+# 支持通配符（fnmatch），相对 docs/ 的路径
+#
+# 示例：
+# handover/_template.md
+# drafts/**
+handover/_template.md
+handover/14_recent_changes_*.md
