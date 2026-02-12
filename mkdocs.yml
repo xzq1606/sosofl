@@ -1,0 +1,178 @@
+site_name: quant-sosofl
+site_description: quant-sosofl internal documentation
+docs_dir: docs
+site_dir: .site
+
+theme:
+  name: material
+  language: zh
+  features:
+    - navigation.instant
+    - navigation.sections
+    - navigation.indexes
+    - content.code.copy
+
+plugins:
+  - search
+
+markdown_extensions:
+  - admonition
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+
+nav:
+  - 首页: README.md
+  - 一眼看懂: at_a_glance.md
+  - 系统图谱: system_map.md
+  - 系统全景（一页）: system_panorama_one_pager.md
+  - 产物索引: artifacts/index.md
+  - 术语表: glossary.md
+  - LLM:
+      - 快速上手: llm/quickstart.md
+      - Owner Agent 顶级模板: llm/owner_agent_template_quant_sosofl.md
+      - Context Pack: llm/context_pack.md
+      - Trae GPT-5.2 Max 作业手册: llm/trae_gpt52_max_playbook.md
+      - Git（面向 GPT-5.2）: llm/git_for_gpt52.md
+      - 命令安全矩阵: llm/command_safety_matrix.md
+  - 接手编程:
+      - 概览: onboarding/README.md
+      - A 计划生成最小闭环: onboarding/path_a_pipeline_min_loop.md
+      - B 执行闭环与事件流: onboarding/path_b_executor_events.md
+      - C 门禁与 Phase E 裁判: onboarding/path_c_gates_phase_e.md
+      - D 策略开发与安全改动: onboarding/path_d_strategy_dev.md
+  - 交接:
+      - 交接索引: handover/README.md
+      - 项目概览: handover/01_project_overview.md
+      - 开发环境: handover/02_dev_environment.md
+      - 代码结构: handover/03_code_structure.md
+      - 部署运维: handover/04_deployment_ops.md
+      - 测试: handover/05_testing.md
+      - 交接事项: handover/06_handover_items.md
+      - 最近改动（2026-02-12）: handover/14_recent_changes_2026-02-12.md
+      - 最近改动（2026-02-11）: handover/14_recent_changes_2026-02-11.md
+      - 最近改动（2026-02-10）: handover/14_recent_changes_2026-02-10.md
+      - 最近改动（2026-02-09）: handover/14_recent_changes_2026-02-09.md
+      - 最近改动（2026-02-08）: handover/14_recent_changes_2026-02-08.md
+      - 最近改动（2026-02-07）: handover/14_recent_changes_2026-02-07.md
+      - 最近改动（2026-02-06）: handover/14_recent_changes_2026-02-06.md
+      - 最近改动（2026-02-05）: handover/14_recent_changes_2026-02-05.md
+      - 最近改动（2026-02-04）: handover/14_recent_changes_2026-02-04.md
+      - 最近改动（2026-02-03）: handover/14_recent_changes_2026-02-03.md
+      - 交接胶囊（2026-02-12）: handover/15_handoff_capsule_2026-02-12_phasee_continuity_daily_backfill.md
+      - 交接胶囊（2026-02-10）: handover/15_handoff_capsule_2026-02-10_trea_gpt5_2.md
+      - 服务器事实: handover/08_server_facts.md
+      - 本地 vs 服务器差异: handover/local_vs_server_diff.md
+  - 架构: architecture.md
+  - 运维: ops_runbook.md
+  - 运维一键工具: ops_oneclick_tools.md
+  - 统一入口: quantctl.md
+  - 文档规范: doc_conventions.md
+  - 服务器验收协议: server_acceptance_protocol.md
+  - Phase E:
+      - 一页全景: phase_e_handover_one_pager.md
+      - 放量 Runbook: phase_e_rollout_runbook.md
+      - 日检查清单: phase_e_daily_checklist.md
+      - 产物矩阵: phase_e_artifacts_matrix.md
+      - 策略刷新 Runbook: phase_e_strategy_refresh_runbook.md
+      - 策略刷新验收清单: phase_e_strategy_refresh_acceptance_checklist.md
+      - 依赖预算与降级: phase_e_dependency_budget.md
+  - Facts:
+      - 概览: facts/README.md
+      - 快照契约: facts/snapshot_contract.md
+  - Evidence:
+      - 概览: evidence/README.md
+      - decision_bundle 与 refs: evidence/decision_bundle_and_refs.md
+  - 策略:
+      - 盈利优先运行模型: profit_first_operating_model.md
+      - 做空理念与失败模式库: strategy/short_selling_playbook.md
+      - 策略语义: strategy_semantics.md
+      - 策略模块模板: strategy_module_template.md
+  - 事件 Schema: event_schema.md
+  - 里程碑:
+      - 定义: milestone_definitions.md
+      - 清单: milestone_checklist.md
+  - 资料库:
+      - ADR:
+          - 0001 OUTPUT_DIR 与 systemd: adr/0001-output-dir-and-systemd.md
+          - 0002 Income Events 与归因: adr/0002-income-events-and-attribution.md
+      - 交接附录:
+          - Trae 切号 Universe8: handover/07_trae_account_switch_universe8.md
+          - 项目脑图: handover/09_project_mindmap.md
+          - 服务器资产清单: handover/10_server_asset_inventory.md
+          - 交接会议包: handover/11_handover_meeting_pack.md
+          - 服务启停排障: handover/12_services_startstop_troubleshooting.md
+          - 交接签收表: handover/13_handover_signoff_sheet.md
+          - Phase E M14 校准: handover/14_phase_e_m14_calibration_guide.md
+          - Phase E 演练模板: handover/15_phase_e_handover_drill_template.md
+          - Plan Diff（Current vs Staging4）: handover/plan_diff_current_vs_staging4.md
+      - 清单与对外:
+          - 交接检查清单: handover_checklist.md
+          - 外部团队交接: handover_external_team.md
+      - 环境与部署:
+          - Linux 部署: linux_deploy.md
+          - 本地首次运行: local_first_runbook.md
+          - 数据与产物版本化: data_versioning.md
+          - 运维契约: operational_contracts.md
+          - 服务器部署核验清单: server_deploy_verification_checklist.md
+          - 服务器 Phase E 部署: server_phase_e_deploy.md
+      - MCP:
+          - MCP 配置: mcp_setup.md
+          - Windows 一键配置: mcp_windows_oneclick.md
+      - Phase E 扩展:
+          - 自动升档: phase_e_auto_upgrade.md
+          - 控制面互斥: phase_e_control_plane_mutex.md
+          - 控制面副作用清单: phase_e_control_plane_side_effects.md
+          - Day0 演练 SOP: phase_e_day0_rehearsal_sop.md
+          - 交接执行 Playbook: phase_e_handover_execution_playbook.md
+          - 事故复盘模板: phase_e_incident_postmortem_template.md
+          - 主网 Canary 验收 SOP: phase_e_mainnet_canary_acceptance_sop.md
+          - 主网切换 Runbook: phase_e_mainnet_switch_runbook.md
+          - 角色与执行 Runbook: phase_e_roles_execution_runbook.md
+          - 测试网 Runbook: phase_e_testnet_runbook.md
+          - 测试网交易验收清单: phase_e_testnet_trade_acceptance_checklist.md
+      - 发布与放量:
+          - 主网放量阶梯: mainnet_rollout_ladder.md
+          - 发布清单: release_checklist.md
+          - 发布交付放量（100%）: release_delivery_rollout_100_trendshort.md
+          - Step A 主网 Dryrun 24h SOP: step_a_mainnet_dryrun_24h_sop.md
+          - 0→100 升级 SOP: rollout_upgrade_0_to_100_sop.md
+          - 放量升级检查清单: runbook_rollout_100_upgrade_checklist.md
+      - 策略与研究:
+          - 项目简介: project_brief.md
+          - 项目路线图: project_roadmap.md
+          - 训练信号提供器: training_signal_provider.md
+          - 90D 数据源矩阵: trendshort_90d_data_source_matrix.md
+          - 信号系统: signal_system.md
+          - 信号验收: signal_acceptance.md
+          - 信号实验: signal_experiment.md
+          - 方向做空 Dryrun: directional_short_dryrun.md
+          - 设计要求: design_requirements.md
+          - Binance 变更监控: binance_change_watch.md
+          - 利润 Playbook: profit_playbook.md
+          - 盈利回测口径: profitability_backtest.md
+          - Pump-Fade Edge Stack: pump_fade_edge_stack.md
+          - 策略分配: strategy_allocation.md
+          - Alpha 永续做空: strategy_alpha_perp_short.md
+          - 候选想法: strategy_candidate_ideas.md
+          - 打磨卡片: strategy_polishing_cards.md
+          - 盈利对比: strategy_profitability_compare.md
+          - Tokyo 主网盈利 Playbook: tokyo_mainnet_profit_playbook.md
+          - 生产盈利放量: prod_profit_rollout.md
+          - 生产链 SOP: production_chain_sop.md
+          - Review Pack: review_pack.md
+          - Skills 质量: skills_quality.md
+          - Trae 切号交接: trae_account_switch_handoff.md
+          - Trae 历史索引: trae_history_ingested.md
+          - Trae 历史索引 user226118751109: trae_history_user226118751109_ingested.md
+          - Trae 历史索引 xzq1606: trae_history_xzq1606_ingested.md
+          - Trae 历史索引 谢先生420: trae_history_谢先生420_ingested.md
+  - 模板:
+      - Decision Log: handoff_templates/decision_log.md
+      - Handoff Pack: handoff_templates/handoff_pack.md
+      - Postmortem: handoff_templates/postmortem.md
+
+validation:
+  nav:
+    omitted_files: ignore

@@ -1,0 +1,23 @@
+repos:
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v4.6.0
+    hooks:
+      - id: check-yaml
+      - id: check-json
+      - id: end-of-file-fixer
+      - id: trailing-whitespace
+      - id: detect-private-key
+      - id: check-added-large-files
+        args: ["--maxkb=5120"]
+  - repo: local
+    hooks:
+      - id: no-secrets-committed
+        name: no-secrets-committed
+        entry: python tools/no_secrets_committed_check.py
+        language: system
+        pass_filenames: false
+      - id: forbid-artifacts
+        name: forbid-artifacts
+        entry: python tools/precommit_forbid_paths.py
+        language: system
+        pass_filenames: false
